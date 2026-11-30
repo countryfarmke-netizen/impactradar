@@ -1,15 +1,16 @@
 {
- "updated": "2026-11-29T13:53Z",
+ "updated": "2026-11-30T16:26Z",
  "log": [
-  "Google Alert 1: 0 read, 0 new active",
-  "Google Alert 2: 1 read, 0 new active",
-  "Google Alert 3: 1 read, 0 new active",
+  "Google Alert 1: 1 read, 0 new active",
+  "Google Alert 2: 0 read, 0 new active",
+  "Google Alert 3: 0 read, 0 new active",
   "Google Alert 4: 0 read, 0 new active",
-  "Google Alert 5: 1 read, 0 new active",
-  "Google Alert 6: 0 read, 0 new active",
+  "Google Alert 5: 0 read, 0 new active",
+  "Google Alert 6: 1 read, 1 new active",
   "fundsforNGOs: 64 read, 0 new active",
   "Mastercard Foundation: 38 read, 0 new active",
-  "World Bank procurement (Kenya): 100 read, 0 new active"
+  "World Bank procurement (Kenya): 100 read, 0 new active",
+  "Sheet: {\"added\":1}"
  ],
  "items": [
   {
@@ -431,6 +432,23 @@
    "contacts": [],
    "kind": "Grant",
    "lanes": [
+    "Graduate & youth employability"
+   ],
+   "funders": []
+  },
+  {
+   "id": "ef5203bf7dde",
+   "v": 2,
+   "first_seen": "2026-11-30",
+   "title": "6 International Donors Behind Youth Employment Projects Run by Ugandan NGOs",
+   "link": "https://www.fundsforngos.org/article-contributions/6-international-donors-behind-youth-employment-projects-run-by-ugandan-ngos/",
+   "source": "Google Alert 6",
+   "score": 10,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [
+    "AI & digital skills",
     "Graduate & youth employability"
    ],
    "funders": []
@@ -1653,6 +1671,30 @@
  ],
  "signals": [
   {
+   "id": "8314c70200fb",
+   "date": "2026-11-30",
+   "title": "Women leaders call for stronger public education to curb gender-based violence",
+   "link": "https://educationnews.co.ke/news/women-leaders-call-for-stronger-public-education-to-curb-gender-based-violence",
+   "source": "Google Alert 1",
+   "lanes": [
+    "Blue-collar & vocational"
+   ],
+   "funders": []
+  },
+  {
+   "id": "a9e434796c4d",
+   "date": "2026-11-30",
+   "title": "ILO and IGAD support 2026 IGAD Media Awards in Uganda to promote responsible reporting on labour migration and decent work across East Africa",
+   "link": "https://news.fundsforngos.org/2026/11/30/ilo-igad-2026-igad-media-awards-responsible-journalism-labour-migration/",
+   "source": "fundsforNGOs",
+   "lanes": [
+    "Labour migration"
+   ],
+   "funders": [
+    "ILO"
+   ]
+  },
+  {
    "id": "a02225f2d105",
    "date": "2026-11-29",
    "title": "DoorDash&#39;s Instacart deal could limit gig workers&#39; earning power | Business Insider Africa",
@@ -1994,7 +2036,7 @@
    "lane": "AI & digital skills",
    "signals_30d": 3,
    "signals_prev30d": 1,
-   "open_calls": 25,
+   "open_calls": 26,
    "top_funders": [
     "UNDP"
    ],
@@ -2012,7 +2054,7 @@
   },
   {
    "lane": "Blue-collar & vocational",
-   "signals_30d": 5,
+   "signals_30d": 6,
    "signals_prev30d": 0,
    "open_calls": 12,
    "top_funders": [],
@@ -2035,7 +2077,7 @@
    "lane": "Graduate & youth employability",
    "signals_30d": 4,
    "signals_prev30d": 1,
-   "open_calls": 23,
+   "open_calls": 24,
    "top_funders": [
     "ILO",
     "African Development Bank"
@@ -2045,7 +2087,7 @@
   },
   {
    "lane": "Labour migration",
-   "signals_30d": 2,
+   "signals_30d": 3,
    "signals_prev30d": 0,
    "open_calls": 2,
    "top_funders": [

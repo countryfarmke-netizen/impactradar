@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-01T23:21Z",
+ "updated": "2026-12-03T04:30Z",
  "log": [
   "Google Alert 1: 0 read, 0 new active",
-  "Google Alert 2: 0 read, 0 new active",
-  "Google Alert 3: 0 read, 0 new active",
-  "Google Alert 4: 0 read, 0 new active",
-  "Google Alert 5: 1 read, 0 new active",
-  "Google Alert 6: 0 read, 0 new active",
+  "Google Alert 2: 5 read, 2 new active",
+  "Google Alert 3: 2 read, 1 new active",
+  "Google Alert 4: 3 read, 0 new active",
+  "Google Alert 5: 0 read, 0 new active",
+  "Google Alert 6: 4 read, 2 new active",
   "fundsforNGOs: 64 read, 0 new active",
-  "Mastercard Foundation: 38 read, 0 new active",
+  "Mastercard Foundation: 39 read, 0 new active",
   "World Bank procurement (Kenya): 100 read, 1 new active"
  ],
  "items": [
@@ -105,6 +105,22 @@
    "kind": "Grant",
    "lanes": [
     "AI & digital skills"
+   ],
+   "funders": []
+  },
+  {
+   "id": "36e5c322a647",
+   "v": 2,
+   "first_seen": "2026-12-03",
+   "title": "Consultancy to Develop and Implement a National Technical and Vocational Education and Training Information System (TVET-IS) For Saint Lucia",
+   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485044",
+   "source": "World Bank procurement (Kenya)",
+   "score": 5,
+   "deadline": "2027-01-06",
+   "contacts": [],
+   "kind": "RFP",
+   "lanes": [
+    "Blue-collar & vocational"
    ],
    "funders": []
   },
@@ -892,6 +908,36 @@
    ]
   },
   {
+   "id": "9958af53e0a0",
+   "v": 2,
+   "first_seen": "2026-12-03",
+   "title": "Call for Nominations: UIDAI Tagline Contest (India) - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-nominations-uidai-tagline-contest-india/",
+   "source": "Google Alert 2",
+   "score": 7,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "8e9f8dbb1def",
+   "v": 2,
+   "first_seen": "2026-12-03",
+   "title": "Call for Applications: EU\u2013India Young Leaders Exchange Programme - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-applications-eu-india-young-leaders-exchange-programme/",
+   "source": "Google Alert 2",
+   "score": 7,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [
+    "AI & digital skills"
+   ],
+   "funders": []
+  },
+  {
    "id": "a4deb3b16243",
    "v": 2,
    "first_seen": "2026-10-22",
@@ -1240,6 +1286,40 @@
    "kind": "RFP",
    "lanes": [
     "Agri-food jobs"
+   ],
+   "funders": []
+  },
+  {
+   "id": "0380df0eba96",
+   "v": 2,
+   "first_seen": "2026-12-03",
+   "title": "EABL pours Sh2 billion a year into Kenyan sorghum farming",
+   "link": "https://streamlinefeed.co.ke/news/eabl-pours-sh2-billion-a-year-into-kenyan-sorghum-farming",
+   "source": "Google Alert 3",
+   "score": 6,
+   "deadline": "",
+   "contacts": [],
+   "kind": "RFP",
+   "lanes": [
+    "Agri-food jobs"
+   ],
+   "funders": [
+    "ILO"
+   ]
+  },
+  {
+   "id": "f98a18d40cae",
+   "v": 2,
+   "first_seen": "2026-12-03",
+   "title": "Applications Open for International Prize \u201cWomen, Entrepreneurship and Digital\u201d!",
+   "link": "https://www2.fundsforngos.org/women-and-gender/applications-open-for-international-prize-women-entrepreneurship-and-digital/?ut",
+   "source": "Google Alert 6",
+   "score": 6,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [
+    "AI & digital skills"
    ],
    "funders": []
   },
@@ -1682,6 +1762,24 @@
    "kind": "Grant",
    "lanes": [],
    "funders": []
+  },
+  {
+   "id": "6791a7528894",
+   "v": 2,
+   "first_seen": "2026-12-03",
+   "title": "Building Readiness for Filovirus Outbreaks: Addressing Critical Research Gaps for ... - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/building-readiness-for-filovirus-outbreaks-addressing-critical-research-gaps-for-the-bundibugyo-ebola-response-south-africa/",
+   "source": "Google Alert 6",
+   "score": 4,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [
+    "AI & digital skills"
+   ],
+   "funders": [
+    "ILO"
+   ]
   }
  ],
  "signals": [
@@ -2051,7 +2149,7 @@
    "lane": "AI & digital skills",
    "signals_30d": 3,
    "signals_prev30d": 1,
-   "open_calls": 26,
+   "open_calls": 29,
    "top_funders": [
     "UNDP"
    ],
@@ -2071,7 +2169,7 @@
    "lane": "Blue-collar & vocational",
    "signals_30d": 6,
    "signals_prev30d": 0,
-   "open_calls": 12,
+   "open_calls": 13,
    "top_funders": [],
    "pitch": false,
    "asset": "bulk recruitment and employee outsourcing across manufacturing, construction and agriculture"
@@ -2080,7 +2178,7 @@
    "lane": "Agri-food jobs",
    "signals_30d": 4,
    "signals_prev30d": 8,
-   "open_calls": 38,
+   "open_calls": 39,
    "top_funders": [
     "IFC",
     "African Development Bank"

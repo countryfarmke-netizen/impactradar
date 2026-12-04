@@ -1,15 +1,16 @@
 {
- "updated": "2026-12-03T04:30Z",
+ "updated": "2026-12-04T05:40Z",
  "log": [
-  "Google Alert 1: 0 read, 0 new active",
-  "Google Alert 2: 5 read, 2 new active",
-  "Google Alert 3: 2 read, 1 new active",
-  "Google Alert 4: 3 read, 0 new active",
+  "Google Alert 1: 2 read, 1 new active",
+  "Google Alert 2: 1 read, 1 new active",
+  "Google Alert 3: 0 read, 0 new active",
+  "Google Alert 4: 0 read, 0 new active",
   "Google Alert 5: 0 read, 0 new active",
-  "Google Alert 6: 4 read, 2 new active",
+  "Google Alert 6: 0 read, 0 new active",
   "fundsforNGOs: 64 read, 0 new active",
   "Mastercard Foundation: 39 read, 0 new active",
-  "World Bank procurement (Kenya): 100 read, 1 new active"
+  "World Bank procurement (Kenya): 100 read, 3 new active",
+  "Sheet: {\"added\":1}"
  ],
  "items": [
   {
@@ -77,6 +78,22 @@
    "funders": []
   },
   {
+   "id": "3a8d45cacc47",
+   "v": 2,
+   "first_seen": "2026-12-04",
+   "title": "Construction Works of Bedele Animal Laboratory Projects in Bedele Town, South West Oromia, under Bureau of Agriculture.",
+   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485221",
+   "source": "World Bank procurement (Kenya)",
+   "score": 6,
+   "deadline": "2026-12-23",
+   "contacts": [],
+   "kind": "RFP",
+   "lanes": [
+    "Agri-food jobs"
+   ],
+   "funders": []
+  },
+  {
    "id": "bc47773c8d7d",
    "v": 2,
    "first_seen": "2026-11-26",
@@ -85,6 +102,22 @@
    "source": "World Bank procurement (Kenya)",
    "score": 6,
    "deadline": "2026-12-24",
+   "contacts": [],
+   "kind": "RFP",
+   "lanes": [
+    "Agri-food jobs"
+   ],
+   "funders": []
+  },
+  {
+   "id": "4e03c3f2ce48",
+   "v": 2,
+   "first_seen": "2026-12-04",
+   "title": "Procurement of Reproductive Hormone for cattle at FSRP woredas, under Bureau of Agriculture.",
+   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485210",
+   "source": "World Bank procurement (Kenya)",
+   "score": 6,
+   "deadline": "2026-12-31",
    "contacts": [],
    "kind": "RFP",
    "lanes": [
@@ -467,6 +500,26 @@
     "Graduate & youth employability"
    ],
    "funders": []
+  },
+  {
+   "id": "53133eaa278f",
+   "v": 2,
+   "first_seen": "2026-12-04",
+   "title": "5 major changes university and TVET students should expect under new education Bill",
+   "link": "https://peopledaily.digital/news/5-major-changes-university-and-tvet-students-should-expect-under-new-education-bill",
+   "source": "Google Alert 1",
+   "score": 10,
+   "deadline": "",
+   "contacts": [],
+   "kind": "RFP",
+   "lanes": [
+    "Blue-collar & vocational",
+    "Graduate & youth employability",
+    "Workforce & HR capacity"
+   ],
+   "funders": [
+    "Safaricom"
+   ]
   },
   {
    "id": "c2e9e3c7d9f7",
@@ -938,6 +991,22 @@
    "funders": []
   },
   {
+   "id": "e1202a2c03f6",
+   "v": 2,
+   "first_seen": "2026-12-04",
+   "title": "Call for Applications: NBS Living Labs Subsidy Scheme (Netherlands) - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-applications-nbs-living-labs-subsidy-scheme-netherlands/",
+   "source": "Google Alert 2",
+   "score": 7,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": [
+    "Netherlands"
+   ]
+  },
+  {
    "id": "a4deb3b16243",
    "v": 2,
    "first_seen": "2026-10-22",
@@ -1320,6 +1389,22 @@
    "kind": "Grant",
    "lanes": [
     "AI & digital skills"
+   ],
+   "funders": []
+  },
+  {
+   "id": "5955aab1a35c",
+   "v": 2,
+   "first_seen": "2026-12-04",
+   "title": "Recrutement d'une entreprise pour la fourniture des \u00e9quipements dans le cadre de l\u2019enqu\u00eate nationale int\u00e9gr\u00e9e de l\u2019agriculture, de l\u2019\u00e9levage et de l\u2019environnement pour la campagne 2024/2025.",
+   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485255",
+   "source": "World Bank procurement (Kenya)",
+   "score": 6,
+   "deadline": "",
+   "contacts": [],
+   "kind": "RFP",
+   "lanes": [
+    "Agri-food jobs"
    ],
    "funders": []
   },
@@ -1784,6 +1869,29 @@
  ],
  "signals": [
   {
+   "id": "ddbcadc3f36e",
+   "date": "2026-12-04",
+   "title": "TVET graduates flagged off for Viking cruise ship jobs - Kenya News Agency",
+   "link": "https://www.kenyanews.go.ke/tvet-graduates-flagged-off-for-viking-cruise-ship-jobs/",
+   "source": "Google Alert 1",
+   "lanes": [
+    "Blue-collar & vocational",
+    "Graduate & youth employability"
+   ],
+   "funders": []
+  },
+  {
+   "id": "7c59cf27545f",
+   "date": "2026-12-04",
+   "title": "FAO convenes Tajikistan Forum for Resilient Agriculture 2026 in Dushanbe to boost climate-smart farming, seed systems and plant health",
+   "link": "https://news.fundsforngos.org/2026/12/04/fao-tajikistan-forum-resilient-agriculture-2026-seeds-plant-health-climate-smart/",
+   "source": "fundsforNGOs",
+   "lanes": [
+    "Agri-food jobs"
+   ],
+   "funders": []
+  },
+  {
    "id": "8314c70200fb",
    "date": "2026-11-30",
    "title": "Women leaders call for stronger public education to curb gender-based violence",
@@ -2167,18 +2275,18 @@
   },
   {
    "lane": "Blue-collar & vocational",
-   "signals_30d": 6,
+   "signals_30d": 7,
    "signals_prev30d": 0,
-   "open_calls": 13,
+   "open_calls": 14,
    "top_funders": [],
    "pitch": false,
    "asset": "bulk recruitment and employee outsourcing across manufacturing, construction and agriculture"
   },
   {
    "lane": "Agri-food jobs",
-   "signals_30d": 4,
+   "signals_30d": 5,
    "signals_prev30d": 8,
-   "open_calls": 39,
+   "open_calls": 42,
    "top_funders": [
     "IFC",
     "African Development Bank"
@@ -2188,9 +2296,9 @@
   },
   {
    "lane": "Graduate & youth employability",
-   "signals_30d": 4,
+   "signals_30d": 5,
    "signals_prev30d": 1,
-   "open_calls": 24,
+   "open_calls": 25,
    "top_funders": [
     "ILO",
     "African Development Bank"
@@ -2214,7 +2322,7 @@
    "lane": "Workforce & HR capacity",
    "signals_30d": 0,
    "signals_prev30d": 0,
-   "open_calls": 4,
+   "open_calls": 5,
    "top_funders": [],
    "pitch": false,
    "asset": "HR consulting, payroll and training for NGOs and SMEs"

@@ -1,16 +1,15 @@
 {
- "updated": "2026-12-05T13:56Z",
+ "updated": "2026-12-06T14:05Z",
  "log": [
-  "Google Alert 1: 1 read, 0 new active",
+  "Google Alert 1: 0 read, 0 new active",
   "Google Alert 2: 0 read, 0 new active",
-  "Google Alert 3: 2 read, 1 new active",
-  "Google Alert 4: 1 read, 0 new active",
+  "Google Alert 3: 0 read, 0 new active",
+  "Google Alert 4: 0 read, 0 new active",
   "Google Alert 5: 0 read, 0 new active",
-  "Google Alert 6: 4 read, 2 new active",
+  "Google Alert 6: 0 read, 0 new active",
   "fundsforNGOs: 64 read, 0 new active",
   "Mastercard Foundation: 39 read, 0 new active",
-  "World Bank procurement (Kenya): 100 read, 1 new active",
-  "Sheet: {\"added\":1}"
+  "World Bank procurement (Kenya): 100 read, 0 new active"
  ],
  "items": [
   {
@@ -2374,8 +2373,8 @@
   },
   {
    "lane": "Graduate & youth employability",
-   "signals_30d": 6,
-   "signals_prev30d": 1,
+   "signals_30d": 5,
+   "signals_prev30d": 2,
    "open_calls": 26,
    "top_funders": [
     "ILO",

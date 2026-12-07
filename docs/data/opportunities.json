@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:05Z",
+ "updated": "2026-12-07T16:32Z",
  "log": [
   "Google Alert 1: 0 read, 0 new active",
   "Google Alert 2: 0 read, 0 new active",
@@ -1038,24 +1038,6 @@
     "AI & digital skills"
    ],
    "funders": []
-  },
-  {
-   "id": "a4deb3b16243",
-   "v": 2,
-   "first_seen": "2026-10-22",
-   "title": "Treasury Begins Bids Evaluation for 460KM Nairobi-Mombasa Expressway - Kenyans .co.ke",
-   "link": "https://www.kenyans.co.ke/news/128726-treasury-begins-bids-evaluation-460km-nairobi-mombasa-expressway",
-   "source": "Google Alert 3",
-   "score": 6,
-   "deadline": "",
-   "contacts": [],
-   "kind": "EOI",
-   "lanes": [
-    "Blue-collar & vocational"
-   ],
-   "funders": [
-    "ILO"
-   ]
   },
   {
    "id": "4fc8241c169b",
@@ -2354,7 +2336,7 @@
    "lane": "Blue-collar & vocational",
    "signals_30d": 7,
    "signals_prev30d": 1,
-   "open_calls": 15,
+   "open_calls": 14,
    "top_funders": [],
    "pitch": false,
    "asset": "bulk recruitment and employee outsourcing across manufacturing, construction and agriculture"

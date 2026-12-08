@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-07T16:32Z",
+ "updated": "2026-12-08T16:06Z",
  "log": [
   "Google Alert 1: 0 read, 0 new active",
   "Google Alert 2: 0 read, 0 new active",
   "Google Alert 3: 0 read, 0 new active",
-  "Google Alert 4: 0 read, 0 new active",
+  "Google Alert 4: 1 read, 0 new active",
   "Google Alert 5: 0 read, 0 new active",
   "Google Alert 6: 0 read, 0 new active",
   "fundsforNGOs: 64 read, 0 new active",
   "Mastercard Foundation: 39 read, 0 new active",
-  "World Bank procurement (Kenya): 100 read, 0 new active"
+  "World Bank procurement (Kenya): 100 read, 3 new active"
  ],
  "items": [
   {
@@ -648,20 +648,6 @@
    "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/after-the-mangroves-are-planted-who-pays-to-track-their-survival-on-the-kenyan-coast/",
    "source": "Google Alert 2",
    "score": 8,
-   "deadline": "",
-   "contacts": [],
-   "kind": "Grant",
-   "lanes": [],
-   "funders": []
-  },
-  {
-   "id": "3f17b6f01225",
-   "v": 2,
-   "first_seen": "2026-10-23",
-   "title": "Call for EOIs: Architects of Trust \u2013 Community-Driven Demand Creation for New TB Vaccines",
-   "link": "https://www2.fundsforngos.org/community-development-2/call-for-expression-of-interest-architects-of-trust-for-tb-vaccine-demand/",
-   "source": "Google Alert 2",
-   "score": 7,
    "deadline": "",
    "contacts": [],
    "kind": "Grant",
@@ -1429,6 +1415,54 @@
    "first_seen": "2026-12-05",
    "title": "Construction of new laboratory facility for the Agriculture Faculty",
    "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485648",
+   "source": "World Bank procurement (Kenya)",
+   "score": 6,
+   "deadline": "",
+   "contacts": [],
+   "kind": "RFP",
+   "lanes": [
+    "Agri-food jobs"
+   ],
+   "funders": []
+  },
+  {
+   "id": "c2268a68a452",
+   "v": 2,
+   "first_seen": "2026-12-08",
+   "title": "Rehabilitation/Construction of 1 No WCS (GR-04, 3V-1.50m x1.80m) in Polder-66/3 in c/w \"Climate-Smart Agriculture and Water Management (CSAWM) Project (BWDB Part)\" under Cox's Bazar WD Division",
+   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485915",
+   "source": "World Bank procurement (Kenya)",
+   "score": 6,
+   "deadline": "",
+   "contacts": [],
+   "kind": "RFP",
+   "lanes": [
+    "Agri-food jobs"
+   ],
+   "funders": []
+  },
+  {
+   "id": "b6f892436807",
+   "v": 2,
+   "first_seen": "2026-12-08",
+   "title": "Rehabilitation/Construction of 1 No WCS (GR-05, 1V-1.50m x1.80m) in Polder-66/3 in c/w \"Climate-Smart Agriculture and Water Management (CSAWM) Project (BWDB Part)\" under Cox's Bazar WD Division.",
+   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485921",
+   "source": "World Bank procurement (Kenya)",
+   "score": 6,
+   "deadline": "",
+   "contacts": [],
+   "kind": "RFP",
+   "lanes": [
+    "Agri-food jobs"
+   ],
+   "funders": []
+  },
+  {
+   "id": "d61a9fd676d0",
+   "v": 2,
+   "first_seen": "2026-12-08",
+   "title": "Rehabilitation of main sluice canal,1st and 2nd field canal, canal bund, agriculture road of Pahala Kainattamwewa",
+   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485970",
    "source": "World Bank procurement (Kenya)",
    "score": 6,
    "deadline": "",
@@ -2345,7 +2379,7 @@
    "lane": "Agri-food jobs",
    "signals_30d": 5,
    "signals_prev30d": 8,
-   "open_calls": 43,
+   "open_calls": 46,
    "top_funders": [
     "IFC",
     "African Development Bank"

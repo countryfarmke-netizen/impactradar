@@ -1,15 +1,16 @@
 {
- "updated": "2026-12-08T16:06Z",
+ "updated": "2026-12-09T18:36Z",
  "log": [
   "Google Alert 1: 0 read, 0 new active",
-  "Google Alert 2: 0 read, 0 new active",
+  "Google Alert 2: 2 read, 2 new active",
   "Google Alert 3: 0 read, 0 new active",
-  "Google Alert 4: 1 read, 0 new active",
+  "Google Alert 4: 0 read, 0 new active",
   "Google Alert 5: 0 read, 0 new active",
   "Google Alert 6: 0 read, 0 new active",
-  "fundsforNGOs: 64 read, 0 new active",
+  "fundsforNGOs: 64 read, 2 new active",
   "Mastercard Foundation: 39 read, 0 new active",
-  "World Bank procurement (Kenya): 100 read, 3 new active"
+  "World Bank procurement (Kenya): 100 read, 2 new active",
+  "Sheet: {\"added\":3}"
  ],
  "items": [
   {
@@ -347,6 +348,20 @@
    "funders": []
   },
   {
+   "id": "6710329f3b9e",
+   "v": 2,
+   "first_seen": "2026-12-09",
+   "title": "Apply Now: Green RISE East Africa Fellowship Program - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/apply-now-green-rise-east-africa-fellowship-program/",
+   "source": "Google Alert 2",
+   "score": 11,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
    "id": "1dc394e23899",
    "v": 2,
    "first_seen": "2026-11-20",
@@ -653,6 +668,49 @@
    "kind": "Grant",
    "lanes": [],
    "funders": []
+  },
+  {
+   "id": "d1f8e5bfcdf6",
+   "v": 2,
+   "first_seen": "2026-12-09",
+   "title": "ILRI Recruitment 2026: International Livestock Research Institute Announces Job Vacancies ...",
+   "link": "https://www.globalsouthopportunities.com/2026/12/09/ilri-3/",
+   "source": "Google Alert 2",
+   "score": 8,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [
+    "Gig & platform work",
+    "Agri-food jobs",
+    "Graduate & youth employability"
+   ],
+   "funders": []
+  },
+  {
+   "id": "86ca0e56461f",
+   "v": 2,
+   "first_seen": "2026-12-09",
+   "title": "Google launches first Innovation Centre in Soweto with 10,000 Google Career Certificates scholarships for South Africa\u2019s TVET digital skills",
+   "link": "https://news.fundsforngos.org/2026/12/09/google-launches-first-innovation-centre-soweto-10000-career-certificates/",
+   "source": "fundsforNGOs",
+   "score": 8,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [
+    "AI & digital skills",
+    "Blue-collar & vocational",
+    "Agri-food jobs",
+    "Graduate & youth employability"
+   ],
+   "funders": [
+    "World Bank",
+    "African Development Bank",
+    "Netherlands",
+    "ILO",
+    "UNDP"
+   ]
   },
   {
    "id": "fd8dba926d5f",
@@ -1474,6 +1532,62 @@
    "funders": []
   },
   {
+   "id": "d9070f978dae",
+   "v": 2,
+   "first_seen": "2026-12-09",
+   "title": "Zambia releases $540.4 million for agriculture payments and social benefits in November 2026",
+   "link": "https://news.fundsforngos.org/2026/12/09/zambia-releases-540-million-for-agriculture-and-social-benefits-in-november-2026/",
+   "source": "fundsforNGOs",
+   "score": 6,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [
+    "AI & digital skills",
+    "Blue-collar & vocational",
+    "Agri-food jobs",
+    "Graduate & youth employability"
+   ],
+   "funders": [
+    "African Development Bank",
+    "Netherlands",
+    "ILO",
+    "UNDP"
+   ]
+  },
+  {
+   "id": "9a809909ba63",
+   "v": 2,
+   "first_seen": "2026-12-09",
+   "title": "Rehabilitation/Construction of 1 No WCS (GR-09, 2V-1.50m x1.80m) in Polder-66/3 in c/w \"Climate-Smart Agriculture and Water Management (CSAWM) Project (BWDB Part)\" under Cox's Bazar WD Division",
+   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486265",
+   "source": "World Bank procurement (Kenya)",
+   "score": 6,
+   "deadline": "",
+   "contacts": [],
+   "kind": "RFP",
+   "lanes": [
+    "Agri-food jobs"
+   ],
+   "funders": []
+  },
+  {
+   "id": "877bcc094a56",
+   "v": 2,
+   "first_seen": "2026-12-09",
+   "title": "RECRUTEMENT D\u2019UNE AGENCE DE COMMUICATION POUR LA PRODUCTION DE VIDEOS DOCUMENTAIRE ET DE CAPSULES DE CAPITALISATION DES RESULTATS DU PROJET DE DEVELOPPEMENT DE L\u2019AGRICULTURE COMMERCIALE EN GUINEE.",
+   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486321",
+   "source": "World Bank procurement (Kenya)",
+   "score": 6,
+   "deadline": "",
+   "contacts": [],
+   "kind": "RFP",
+   "lanes": [
+    "Agri-food jobs"
+   ],
+   "funders": []
+  },
+  {
    "id": "53395a58c795",
    "v": 2,
    "first_seen": "2026-10-29",
@@ -1950,6 +2064,19 @@
  ],
  "signals": [
   {
+   "id": "676d34309057",
+   "date": "2026-12-09",
+   "title": "ILO and Korea support 96 young Filipinos to graduate from digital and green construction skills training in Pasig",
+   "link": "https://news.fundsforngos.org/2026/12/09/ilo-korea-96-graduates-digital-green-construction-philippines-pasig/",
+   "source": "fundsforNGOs",
+   "lanes": [
+    "Graduate & youth employability"
+   ],
+   "funders": [
+    "ILO"
+   ]
+  },
+  {
    "id": "71d7248b21b7",
    "date": "2026-12-05",
    "title": "TVET graduates urged to turn skills into job-creating ventures - Kenya News Agency",
@@ -2350,7 +2477,7 @@
    "lane": "AI & digital skills",
    "signals_30d": 3,
    "signals_prev30d": 1,
-   "open_calls": 31,
+   "open_calls": 33,
    "top_funders": [
     "UNDP"
    ],
@@ -2361,7 +2488,7 @@
    "lane": "Gig & platform work",
    "signals_30d": 1,
    "signals_prev30d": 0,
-   "open_calls": 2,
+   "open_calls": 3,
    "top_funders": [],
    "pitch": false,
    "asset": "payroll and compliance expertise to formalise and protect gig workers"
@@ -2370,7 +2497,7 @@
    "lane": "Blue-collar & vocational",
    "signals_30d": 7,
    "signals_prev30d": 1,
-   "open_calls": 14,
+   "open_calls": 16,
    "top_funders": [],
    "pitch": false,
    "asset": "bulk recruitment and employee outsourcing across manufacturing, construction and agriculture"
@@ -2379,7 +2506,7 @@
    "lane": "Agri-food jobs",
    "signals_30d": 5,
    "signals_prev30d": 8,
-   "open_calls": 46,
+   "open_calls": 51,
    "top_funders": [
     "IFC",
     "African Development Bank"
@@ -2389,9 +2516,9 @@
   },
   {
    "lane": "Graduate & youth employability",
-   "signals_30d": 5,
+   "signals_30d": 6,
    "signals_prev30d": 2,
-   "open_calls": 26,
+   "open_calls": 29,
    "top_funders": [
     "ILO",
     "African Development Bank"

@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-09T18:36Z",
+ "updated": "2026-12-10T20:27Z",
  "log": [
   "Google Alert 1: 0 read, 0 new active",
-  "Google Alert 2: 2 read, 2 new active",
+  "Google Alert 2: 11 read, 9 new active",
   "Google Alert 3: 0 read, 0 new active",
   "Google Alert 4: 0 read, 0 new active",
-  "Google Alert 5: 0 read, 0 new active",
+  "Google Alert 5: 1 read, 0 new active",
   "Google Alert 6: 0 read, 0 new active",
-  "fundsforNGOs: 64 read, 2 new active",
+  "fundsforNGOs: 64 read, 3 new active",
   "Mastercard Foundation: 39 read, 0 new active",
-  "World Bank procurement (Kenya): 100 read, 2 new active",
-  "Sheet: {\"added\":3}"
+  "World Bank procurement (Kenya): 100 read, 5 new active",
+  "Sheet: {\"added\":7}"
  ],
  "items": [
   {
@@ -154,6 +154,22 @@
    "kind": "RFP",
    "lanes": [
     "Blue-collar & vocational"
+   ],
+   "funders": []
+  },
+  {
+   "id": "76b497eb8fcf",
+   "v": 2,
+   "first_seen": "2026-12-10",
+   "title": "\u00c9tudes de faisabilit\u00e9 int\u00e9gr\u00e9es (APS) pour l'ensemble du programme Dogo-Bis (hydro\u00e9lectricit\u00e9, irrigation et agriculture, foresterie y compris aquaculture)",
+   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486281",
+   "source": "World Bank procurement (Kenya)",
+   "score": 6,
+   "deadline": "2027-01-26",
+   "contacts": [],
+   "kind": "RFP",
+   "lanes": [
+    "Agri-food jobs"
    ],
    "funders": []
   },
@@ -353,6 +369,20 @@
    "first_seen": "2026-12-09",
    "title": "Apply Now: Green RISE East Africa Fellowship Program - fundsforNGOs",
    "link": "https://www2.fundsforngos.org/fellowships/apply-now-green-rise-east-africa-fellowship-program/",
+   "source": "Google Alert 2",
+   "score": 11,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "a30a0453b56a",
+   "v": 2,
+   "first_seen": "2026-12-10",
+   "title": "Who Funds Grassroots Justice Centers and Community Paralegals in Kenya ?",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/who-funds-grassroots-justice-centers-and-community-paralegals-in-kenya/",
    "source": "Google Alert 2",
    "score": 11,
    "deadline": "",
@@ -573,6 +603,47 @@
    ]
   },
   {
+   "id": "153ad94ee59f",
+   "v": 2,
+   "first_seen": "2026-12-10",
+   "title": "Who Funds Public Interest Litigation for Human Rights in South Africa? - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/who-funds-public-interest-litigation-for-human-rights-in-south-africa/",
+   "source": "Google Alert 2",
+   "score": 9,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "1a6b5d5af0cc",
+   "v": 2,
+   "first_seen": "2026-12-10",
+   "title": "Tunisia and the African Development Bank report progress in water, sanitation, agriculture and jobs after 2026 portfolio review",
+   "link": "https://news.fundsforngos.org/2026/12/10/tunisia-afdb-portfolio-review-2026-water-sanitation-agriculture-jobs/",
+   "source": "fundsforNGOs",
+   "score": 9,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [
+    "AI & digital skills",
+    "Blue-collar & vocational",
+    "Agri-food jobs",
+    "Graduate & youth employability",
+    "Workforce & HR capacity"
+   ],
+   "funders": [
+    "World Bank",
+    "AfDB",
+    "African Development Bank",
+    "Gates Foundation",
+    "ILO",
+    "UNDP"
+   ]
+  },
+  {
    "id": "b32916813234",
    "v": 2,
    "first_seen": "2026-11-03",
@@ -711,6 +782,62 @@
     "ILO",
     "UNDP"
    ]
+  },
+  {
+   "id": "c4668531a3cd",
+   "v": 2,
+   "first_seen": "2026-12-10",
+   "title": "Where Youth -Led Human Rights Groups Can Find Seed Funding - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/where-youth-led-human-rights-groups-can-find-seed-funding/",
+   "source": "Google Alert 2",
+   "score": 8,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "3628c41c48f7",
+   "v": 2,
+   "first_seen": "2026-12-10",
+   "title": "How to Use Past Grant Awards to Find Donors for Your Human Rights Project",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-use-past-grant-awards-to-find-donors-for-your-human-rights-project/",
+   "source": "Google Alert 2",
+   "score": 8,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "0ce65d79b5a9",
+   "v": 2,
+   "first_seen": "2026-12-10",
+   "title": "Will Donors Cover Travel, Translation and Childcare for Survivors Seeking Justice?",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/will-donors-cover-travel-translation-and-childcare-for-survivors-seeking-justice/",
+   "source": "Google Alert 2",
+   "score": 8,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "73bbaf2f27b9",
+   "v": 2,
+   "first_seen": "2026-12-10",
+   "title": "Which Human Rights Funders Accept Proposals Without an Invitation? - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/which-human-rights-funders-accept-proposals-without-an-invitation/",
+   "source": "Google Alert 2",
+   "score": 8,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
   },
   {
    "id": "fd8dba926d5f",
@@ -1084,19 +1211,17 @@
    "funders": []
   },
   {
-   "id": "4fc8241c169b",
+   "id": "fb2314c0e7fc",
    "v": 2,
-   "first_seen": "2026-10-25",
-   "title": "Construction of 10 roll-up plastic, shade Net and irrigation system for smart climate Agriculture in Maseru and Berea",
-   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477008",
-   "source": "World Bank procurement (Kenya)",
-   "score": 6,
+   "first_seen": "2026-12-10",
+   "title": "What Counts as Progress When a Human Rights Grant Funds Years of Advocacy?",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/what-counts-as-progress-when-a-human-rights-grant-funds-years-of-advocacy/",
+   "source": "Google Alert 2",
+   "score": 7,
    "deadline": "",
    "contacts": [],
-   "kind": "RFP",
-   "lanes": [
-    "Agri-food jobs"
-   ],
+   "kind": "Grant",
+   "lanes": [],
    "funders": []
   },
   {
@@ -1588,6 +1713,70 @@
    "funders": []
   },
   {
+   "id": "2e0d48bb1d27",
+   "v": 2,
+   "first_seen": "2026-12-10",
+   "title": "Rehabilitation/Construction of 1 No WCS (GR-11, 2V-1.50m x1.80m) in Polder-66/3 in c/w \"Climate-Smart Agriculture and Water Management (CSAWM) Project (BWDB Part)\" under Cox's Bazar WD Division",
+   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486434",
+   "source": "World Bank procurement (Kenya)",
+   "score": 6,
+   "deadline": "",
+   "contacts": [],
+   "kind": "RFP",
+   "lanes": [
+    "Agri-food jobs"
+   ],
+   "funders": []
+  },
+  {
+   "id": "d94d6c2bccb8",
+   "v": 2,
+   "first_seen": "2026-12-10",
+   "title": "Rehabilitation/Construction of 1 No WCS (GR-14, 3V-1.50m x1.80m) in Polder-66/3 in c/w \"Climate-Smart Agriculture and Water Management (CSAWM) Project (BWDB Part)\" under Cox's Bazar WD Division.",
+   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486450",
+   "source": "World Bank procurement (Kenya)",
+   "score": 6,
+   "deadline": "",
+   "contacts": [],
+   "kind": "RFP",
+   "lanes": [
+    "Agri-food jobs"
+   ],
+   "funders": []
+  },
+  {
+   "id": "d23695d2ca89",
+   "v": 2,
+   "first_seen": "2026-12-10",
+   "title": "Rehabilitation/Construction of 1 No WCS (GR-15, 2V-1.50m x1.80m) in Polder-66/3 in c/w \"Climate-Smart Agriculture and Water Management (CSAWM) Project (BWDB Part)\" under Cox's Bazar WD Division.",
+   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486468",
+   "source": "World Bank procurement (Kenya)",
+   "score": 6,
+   "deadline": "",
+   "contacts": [],
+   "kind": "RFP",
+   "lanes": [
+    "Agri-food jobs"
+   ],
+   "funders": []
+  },
+  {
+   "id": "1140fb9a2630",
+   "v": 2,
+   "first_seen": "2026-12-10",
+   "title": "Rehabilitation/Construction of 1 No WCS (GR-10, 3V-1.50m x1.80m) in Polder-66/3 in c/w \"Climate-Smart Agriculture and Water Management (CSAWM) Project (BWDB Part)\" under Cox's Bazar WD Division",
+   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486401",
+   "source": "World Bank procurement (Kenya)",
+   "score": 6,
+   "deadline": "",
+   "contacts": [],
+   "kind": "RFP",
+   "lanes": [
+    "Agri-food jobs"
+   ],
+   "funders": []
+  },
+  {
    "id": "53395a58c795",
    "v": 2,
    "first_seen": "2026-10-29",
@@ -1748,6 +1937,45 @@
     "Graduate & youth employability"
    ],
    "funders": []
+  },
+  {
+   "id": "abd9e341492a",
+   "v": 2,
+   "first_seen": "2026-12-10",
+   "title": "Who Funds Women&#39;s Rights Work After the 16 Days of Activism End? - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/who-funds-womens-rights-work-after-the-16-days-of-activism-end/",
+   "source": "Google Alert 2",
+   "score": 5,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "31ce474c09ec",
+   "v": 2,
+   "first_seen": "2026-12-10",
+   "title": "World Bank report says Indonesia\u2019s agrifood system could drive productivity-led growth and jobs",
+   "link": "https://news.fundsforngos.org/2026/12/10/world-bank-report-indonesia-agrifood-productivity-jobs/",
+   "source": "fundsforNGOs",
+   "score": 5,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [
+    "AI & digital skills",
+    "Blue-collar & vocational",
+    "Agri-food jobs",
+    "Workforce & HR capacity"
+   ],
+   "funders": [
+    "World Bank",
+    "African Development Bank",
+    "Gates Foundation",
+    "ILO",
+    "UNDP"
+   ]
   },
   {
    "id": "517045686a4c",
@@ -2060,9 +2288,59 @@
     "AI & digital skills"
    ],
    "funders": []
+  },
+  {
+   "id": "c0cefbb3b84c",
+   "v": 2,
+   "first_seen": "2026-12-10",
+   "title": "What Can a $5,000 Human Rights Grant Realistically Achieve? - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/what-can-a-5000-human-rights-grant-realistically-achieve/",
+   "source": "Google Alert 2",
+   "score": 4,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "25104adbb426",
+   "v": 2,
+   "first_seen": "2026-12-10",
+   "title": "Virginia awards $4.7 million for \u201cEarn to Learn\u201d apprenticeships to build rural healthcare talent",
+   "link": "https://news.fundsforngos.org/2026/12/10/virginia-4-7m-earn-to-learn-rural-healthcare-apprenticeships/",
+   "source": "fundsforNGOs",
+   "score": 4,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [
+    "AI & digital skills",
+    "Blue-collar & vocational",
+    "Agri-food jobs",
+    "Workforce & HR capacity"
+   ],
+   "funders": [
+    "World Bank",
+    "African Development Bank",
+    "Gates Foundation",
+    "ILO",
+    "UNDP"
+   ]
   }
  ],
  "signals": [
+  {
+   "id": "cc6c31adaaaf",
+   "date": "2026-12-10",
+   "title": "GIG SDB: Africa Is Now The Engine, Dilution Is The Trade Off - Simply Wall St",
+   "link": "https://simplywall.st/community/narratives/se/consumer-services/sto-gig-sdb/gig-software-shares/d2hb3eee-africa-expansion-and-cost-cuts-will-reshape-this-gaming-platforms-long-term-prospects/updates/2-the-thesis-on-gig-software-has-been-reviewed-and-reaffirmed",
+   "source": "Google Alert 5",
+   "lanes": [
+    "Gig & platform work"
+   ],
+   "funders": []
+  },
   {
    "id": "676d34309057",
    "date": "2026-12-09",
@@ -2477,7 +2755,7 @@
    "lane": "AI & digital skills",
    "signals_30d": 3,
    "signals_prev30d": 1,
-   "open_calls": 33,
+   "open_calls": 36,
    "top_funders": [
     "UNDP"
    ],
@@ -2486,7 +2764,7 @@
   },
   {
    "lane": "Gig & platform work",
-   "signals_30d": 1,
+   "signals_30d": 2,
    "signals_prev30d": 0,
    "open_calls": 3,
    "top_funders": [],
@@ -2497,16 +2775,16 @@
    "lane": "Blue-collar & vocational",
    "signals_30d": 7,
    "signals_prev30d": 1,
-   "open_calls": 16,
+   "open_calls": 19,
    "top_funders": [],
    "pitch": false,
    "asset": "bulk recruitment and employee outsourcing across manufacturing, construction and agriculture"
   },
   {
    "lane": "Agri-food jobs",
-   "signals_30d": 5,
-   "signals_prev30d": 8,
-   "open_calls": 51,
+   "signals_30d": 4,
+   "signals_prev30d": 9,
+   "open_calls": 58,
    "top_funders": [
     "IFC",
     "African Development Bank"
@@ -2516,9 +2794,9 @@
   },
   {
    "lane": "Graduate & youth employability",
-   "signals_30d": 6,
-   "signals_prev30d": 2,
-   "open_calls": 29,
+   "signals_30d": 5,
+   "signals_prev30d": 3,
+   "open_calls": 30,
    "top_funders": [
     "ILO",
     "African Development Bank"
@@ -2542,7 +2820,7 @@
    "lane": "Workforce & HR capacity",
    "signals_30d": 0,
    "signals_prev30d": 0,
-   "open_calls": 5,
+   "open_calls": 8,
    "top_funders": [],
    "pitch": false,
    "asset": "HR consulting, payroll and training for NGOs and SMEs"

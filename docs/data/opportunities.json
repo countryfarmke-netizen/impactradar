@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-10T20:27Z",
+ "updated": "2026-12-11T21:36Z",
  "log": [
   "Google Alert 1: 0 read, 0 new active",
-  "Google Alert 2: 11 read, 9 new active",
+  "Google Alert 2: 12 read, 5 new active",
   "Google Alert 3: 0 read, 0 new active",
-  "Google Alert 4: 0 read, 0 new active",
-  "Google Alert 5: 1 read, 0 new active",
+  "Google Alert 4: 2 read, 0 new active",
+  "Google Alert 5: 0 read, 0 new active",
   "Google Alert 6: 0 read, 0 new active",
-  "fundsforNGOs: 64 read, 3 new active",
+  "fundsforNGOs: 64 read, 0 new active",
   "Mastercard Foundation: 39 read, 0 new active",
-  "World Bank procurement (Kenya): 100 read, 5 new active",
-  "Sheet: {\"added\":7}"
+  "World Bank procurement (Kenya): 100 read, 0 new active",
+  "Sheet: {\"added\":2}"
  ],
  "items": [
   {
@@ -155,6 +155,20 @@
    "lanes": [
     "Blue-collar & vocational"
    ],
+   "funders": []
+  },
+  {
+   "id": "dafaed5e245f",
+   "v": 2,
+   "first_seen": "2026-12-11",
+   "title": "Call for Nominations: Disability Smart Impact Recruitment Award - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-nominations-disability-smart-impact-recruitment-award/",
+   "source": "Google Alert 2",
+   "score": 5,
+   "deadline": "2027-01-21",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
    "funders": []
   },
   {
@@ -644,6 +658,22 @@
    ]
   },
   {
+   "id": "baa40f8b2cd3",
+   "v": 2,
+   "first_seen": "2026-12-11",
+   "title": "Open Call: Climate-Resilient Agriculture and Genomics Research (Ghana) - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/open-call-climate-resilient-agriculture-and-genomics-research-ghana/",
+   "source": "Google Alert 2",
+   "score": 9,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [
+    "Agri-food jobs"
+   ],
+   "funders": []
+  },
+  {
    "id": "b32916813234",
    "v": 2,
    "first_seen": "2026-11-03",
@@ -837,6 +867,22 @@
    "contacts": [],
    "kind": "Grant",
    "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "1a92eac3f77c",
+   "v": 2,
+   "first_seen": "2026-12-11",
+   "title": "Request for Proposals: Tariqi/Get Into Programme Partner (Jordan) - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/request-for-proposals-tariqi-get-into-programme-partner-jordan/",
+   "source": "Google Alert 2",
+   "score": 8,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [
+    "Graduate & youth employability"
+   ],
    "funders": []
   },
   {
@@ -1777,6 +1823,34 @@
    "funders": []
   },
   {
+   "id": "52d26b7184bc",
+   "v": 2,
+   "first_seen": "2026-12-11",
+   "title": "Apply Now: From Stereotypes to Opportunities Employment Training (Ukraine)",
+   "link": "https://www2.fundsforngos.org/fellowships/apply-now-from-stereotypes-to-opportunities-employment-training-ukraine/",
+   "source": "Google Alert 2",
+   "score": 6,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "0958532b42be",
+   "v": 2,
+   "first_seen": "2026-12-11",
+   "title": "Open Call: MORU\u2013OUCRU Discovery Research Programme - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/open-call-moru-oucru-discovery-research-programme/",
+   "source": "Google Alert 2",
+   "score": 6,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
    "id": "53395a58c795",
    "v": 2,
    "first_seen": "2026-10-29",
@@ -1976,22 +2050,6 @@
     "ILO",
     "UNDP"
    ]
-  },
-  {
-   "id": "517045686a4c",
-   "v": 2,
-   "first_seen": "2026-10-26",
-   "title": "TERMS OF REFERENCE (TOR) ; Project Entrepreneurship Training Consultant for Jenga ...",
-   "link": "https://reliefweb.int/job/4235221/terms-reference-tor-project-entrepreneurship-training-consultant-jenga-ajira-project",
-   "source": "Google Alert 3",
-   "score": 4,
-   "deadline": "",
-   "contacts": [],
-   "kind": "EOI",
-   "lanes": [
-    "Graduate & youth employability"
-   ],
-   "funders": []
   },
   {
    "id": "4ce99e8773ba",
@@ -2330,6 +2388,17 @@
   }
  ],
  "signals": [
+  {
+   "id": "f0bf9c3f3ad2",
+   "date": "2026-12-11",
+   "title": "Kenyan agrifintech Agrails raises $3.2 million to expand embedded climate insurance for farmers and informal workers",
+   "link": "https://news.fundsforngos.org/2026/12/11/kenyan-agrails-raises-3-2-million-embedded-climate-insurance/",
+   "source": "fundsforNGOs",
+   "lanes": [
+    "Agri-food jobs"
+   ],
+   "funders": []
+  },
   {
    "id": "cc6c31adaaaf",
    "date": "2026-12-10",
@@ -2782,9 +2851,9 @@
   },
   {
    "lane": "Agri-food jobs",
-   "signals_30d": 4,
+   "signals_30d": 5,
    "signals_prev30d": 9,
-   "open_calls": 58,
+   "open_calls": 59,
    "top_funders": [
     "IFC",
     "African Development Bank"

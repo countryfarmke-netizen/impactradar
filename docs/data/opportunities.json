@@ -1,16 +1,15 @@
 {
- "updated": "2026-12-11T21:36Z",
+ "updated": "2026-12-12T20:18Z",
  "log": [
   "Google Alert 1: 0 read, 0 new active",
-  "Google Alert 2: 12 read, 5 new active",
-  "Google Alert 3: 0 read, 0 new active",
-  "Google Alert 4: 2 read, 0 new active",
+  "Google Alert 2: 1 read, 0 new active",
+  "Google Alert 3: 2 read, 1 new active",
+  "Google Alert 4: 0 read, 0 new active",
   "Google Alert 5: 0 read, 0 new active",
-  "Google Alert 6: 0 read, 0 new active",
+  "Google Alert 6: 1 read, 1 new active",
   "fundsforNGOs: 64 read, 0 new active",
   "Mastercard Foundation: 39 read, 0 new active",
-  "World Bank procurement (Kenya): 100 read, 0 new active",
-  "Sheet: {\"added\":2}"
+  "World Bank procurement (Kenya): 100 read, 1 new active"
  ],
  "items": [
   {
@@ -158,6 +157,26 @@
    "funders": []
   },
   {
+   "id": "1a84b4dde1fa",
+   "v": 2,
+   "first_seen": "2026-12-12",
+   "title": "EEAS Call for Expression of Interest for the recruitment of one Temporary Agent under ...",
+   "link": "https://www.eeas.europa.eu/eeas/eeas-call-expression-interest-recruitment-one-temporary-agent-under-article-2b-conditions-employment-22_en",
+   "source": "Google Alert 3",
+   "score": 5,
+   "deadline": "2027-01-11",
+   "contacts": [
+    "human-rights@eeas.europa.eu",
+    "ast-sc-staff@eeas.europa.eu",
+    "eeas-hq-applications-ast@eeas.europa.eu"
+   ],
+   "kind": "RFP",
+   "lanes": [],
+   "funders": [
+    "European Union"
+   ]
+  },
+  {
    "id": "dafaed5e245f",
    "v": 2,
    "first_seen": "2026-12-11",
@@ -186,6 +205,28 @@
     "Agri-food jobs"
    ],
    "funders": []
+  },
+  {
+   "id": "0f8581f9bc73",
+   "v": 2,
+   "first_seen": "2026-12-12",
+   "title": "Call for Applications: Africa Youth Climate Fund for Youth -Led Climate - MSME Africa",
+   "link": "https://msmeafricaonline.com/call-for-applications-africa-youth-climate-fund-for-youth-led-climate-projects-in-africa-up-to-20000-in-grants/",
+   "source": "Google Alert 6",
+   "score": 5,
+   "deadline": "2027-02-15",
+   "contacts": [],
+   "kind": "RFP",
+   "lanes": [
+    "Blue-collar & vocational",
+    "Agri-food jobs",
+    "Graduate & youth employability"
+   ],
+   "funders": [
+    "Mastercard Foundation",
+    "World Bank",
+    "ILO"
+   ]
   },
   {
    "id": "fbfb088a4b06",
@@ -2052,6 +2093,22 @@
    ]
   },
   {
+   "id": "e7e7e7fd3179",
+   "v": 2,
+   "first_seen": "2026-12-12",
+   "title": "Engagement of a Firm to undertake the documentation, impact analysis, and assessment of all IDEAS Project interventions across Thirty-Eight (38) Technical and Vocational Education and Training (TVET) ",
+   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487088",
+   "source": "World Bank procurement (Kenya)",
+   "score": 5,
+   "deadline": "",
+   "contacts": [],
+   "kind": "RFP",
+   "lanes": [
+    "Blue-collar & vocational"
+   ],
+   "funders": []
+  },
+  {
    "id": "4ce99e8773ba",
    "v": 2,
    "first_seen": "2026-10-29",
@@ -2844,7 +2901,7 @@
    "lane": "Blue-collar & vocational",
    "signals_30d": 7,
    "signals_prev30d": 1,
-   "open_calls": 19,
+   "open_calls": 21,
    "top_funders": [],
    "pitch": false,
    "asset": "bulk recruitment and employee outsourcing across manufacturing, construction and agriculture"
@@ -2853,7 +2910,7 @@
    "lane": "Agri-food jobs",
    "signals_30d": 5,
    "signals_prev30d": 9,
-   "open_calls": 59,
+   "open_calls": 60,
    "top_funders": [
     "IFC",
     "African Development Bank"
@@ -2865,7 +2922,7 @@
    "lane": "Graduate & youth employability",
    "signals_30d": 5,
    "signals_prev30d": 3,
-   "open_calls": 30,
+   "open_calls": 31,
    "top_funders": [
     "ILO",
     "African Development Bank"

@@ -1,49 +1,18 @@
 {
- "updated": "2026-12-13T19:38Z",
+ "updated": "2026-12-14T21:52Z",
  "log": [
-  "Google Alert 1: 0 read, 0 new active",
-  "Google Alert 2: 0 read, 0 new active",
+  "Google Alert 1: 1 read, 0 new active",
+  "Google Alert 2: 17 read, 9 new active",
   "Google Alert 3: 0 read, 0 new active",
-  "Google Alert 4: 0 read, 0 new active",
+  "Google Alert 4: 1 read, 0 new active",
   "Google Alert 5: 0 read, 0 new active",
-  "Google Alert 6: 0 read, 0 new active",
+  "Google Alert 6: 1 read, 0 new active",
   "fundsforNGOs: 64 read, 0 new active",
   "Mastercard Foundation: 39 read, 0 new active",
-  "World Bank procurement (Kenya): 100 read, 0 new active"
+  "World Bank procurement (Kenya): 100 read, 0 new active",
+  "Sheet: {\"added\":1}"
  ],
  "items": [
-  {
-   "id": "c59e118e7951",
-   "v": 2,
-   "first_seen": "2026-11-26",
-   "title": "Hiring of Eight Digital Skills Trainers - Trainer 4",
-   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483725",
-   "source": "World Bank procurement (Kenya)",
-   "score": 4,
-   "deadline": "2026-12-13",
-   "contacts": [],
-   "kind": "RFP",
-   "lanes": [
-    "AI & digital skills"
-   ],
-   "funders": []
-  },
-  {
-   "id": "92b9180f6000",
-   "v": 2,
-   "first_seen": "2026-11-26",
-   "title": "Hiring of Eight Digital Skills Trainers - Trainer 7",
-   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483731",
-   "source": "World Bank procurement (Kenya)",
-   "score": 4,
-   "deadline": "2026-12-13",
-   "contacts": [],
-   "kind": "RFP",
-   "lanes": [
-    "AI & digital skills"
-   ],
-   "funders": []
-  },
   {
    "id": "14a1575296cd",
    "v": 2,
@@ -444,6 +413,22 @@
    "contacts": [],
    "kind": "Grant",
    "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "fb7593e30e92",
+   "v": 2,
+   "first_seen": "2026-12-14",
+   "title": "Request for Proposal: Youth Advocacy Program for Young People (Canada) - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/request-for-proposal-youth-advocacy-program-for-young-people-canada/",
+   "source": "Google Alert 2",
+   "score": 11,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [
+    "Graduate & youth employability"
+   ],
    "funders": []
   },
   {
@@ -1312,6 +1297,34 @@
    "funders": []
   },
   {
+   "id": "d12d621fd8be",
+   "v": 2,
+   "first_seen": "2026-12-14",
+   "title": "Apply for UNEP Small Grants Project for Mountains Adapt Phase 2 Project - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/apply-for-unep-small-grants-project-for-mountains-adapt-phase-2-project/",
+   "source": "Google Alert 2",
+   "score": 7,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "08d6980185e3",
+   "v": 2,
+   "first_seen": "2026-12-14",
+   "title": "Call for Applications: eYAA Cohort 7 Local Implementing Partner Program - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-applications-eyaa-cohort-7-local-implementing-partner-program/",
+   "source": "Google Alert 2",
+   "score": 7,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
    "id": "6641df7aa451",
    "v": 2,
    "first_seen": "2026-10-30",
@@ -1876,29 +1889,46 @@
    "funders": []
   },
   {
-   "id": "53395a58c795",
+   "id": "fb61eb004e64",
    "v": 2,
-   "first_seen": "2026-10-29",
-   "title": "EBRD backs up to US$16 million for green loans and youth and women\u2019s entrepreneurship in Tajikistan through Humo Bank",
-   "link": "https://news.fundsforngos.org/2026/10/29/ebrd-backs-up-to-16-million-green-loans-youth-women-humo-bank-tajikistan/",
-   "source": "fundsforNGOs",
-   "score": 5,
+   "first_seen": "2026-12-14",
+   "title": "CFAs: Securing Gains and Securing Rights by Advancing Women&#39;s Participation in ... - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/cfas-securing-gains-and-securing-rights-by-advancing-womens-participation-in-governance-peace-and-security-zimbabwe/",
+   "source": "Google Alert 2",
+   "score": 6,
    "deadline": "",
    "contacts": [],
    "kind": "Grant",
-   "lanes": [
-    "Agri-food jobs",
-    "Graduate & youth employability",
-    "Labour migration"
-   ],
-   "funders": [
-    "World Bank",
-    "African Development Bank",
-    "Rockefeller",
-    "ILO",
-    "UNDP",
-    "IFC"
-   ]
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "b0c90984d04c",
+   "v": 2,
+   "first_seen": "2026-12-14",
+   "title": "CFPs: Strengthening Youth Leadership and Local Youth Organizations in Community ...",
+   "link": "https://www2.fundsforngos.org/fellowships/cfps-strengthening-youth-leadership-and-local-youth-organizations-in-community-recovery-ukraine/",
+   "source": "Google Alert 2",
+   "score": 6,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "557ecebe88e7",
+   "v": 2,
+   "first_seen": "2026-12-14",
+   "title": "Open Call: English for Empowerment Innovation Fund (India) - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/open-call-english-for-empowerment-innovation-fund-india/",
+   "source": "Google Alert 2",
+   "score": 6,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
   },
   {
    "id": "77adf16c82d1",
@@ -2093,19 +2123,45 @@
    "funders": []
   },
   {
-   "id": "4ce99e8773ba",
+   "id": "4002332c4d4a",
    "v": 2,
-   "first_seen": "2026-10-29",
-   "title": "Consulting Service for Conducting National Digital Skills Assessment, Framework Development and Implementation Plan",
-   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477839",
-   "source": "World Bank procurement (Kenya)",
-   "score": 4,
+   "first_seen": "2026-12-14",
+   "title": "80+ Must-See High-Impact Grants for Social and Environmental Change - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/listing/80-must-see-high-impact-grants-for-social-and-environmental-change-apply-before-the-year-ends/",
+   "source": "Google Alert 2",
+   "score": 5,
    "deadline": "",
    "contacts": [],
-   "kind": "RFP",
-   "lanes": [
-    "AI & digital skills"
-   ],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "d8ecc5f5feb6",
+   "v": 2,
+   "first_seen": "2026-12-14",
+   "title": "Call for Proposals : Wildlife Rescue and Rehabilitation Support Program (Australia)",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-proposals-wildlife-rescue-and-rehabilitation-support-program-australia/",
+   "source": "Google Alert 2",
+   "score": 5,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "36dd9a7bca11",
+   "v": 2,
+   "first_seen": "2026-12-14",
+   "title": "Call for Proposals : eMpowering Youths Program Across ASEAN - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-proposals-empowering-youths-program-across-asean/",
+   "source": "Google Alert 2",
+   "score": 5,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
    "funders": []
   },
   {
@@ -2865,7 +2921,7 @@
    "lane": "AI & digital skills",
    "signals_30d": 3,
    "signals_prev30d": 1,
-   "open_calls": 36,
+   "open_calls": 33,
    "top_funders": [
     "UNDP"
    ],
@@ -2894,7 +2950,7 @@
    "lane": "Agri-food jobs",
    "signals_30d": 3,
    "signals_prev30d": 11,
-   "open_calls": 59,
+   "open_calls": 58,
    "top_funders": [
     "IFC",
     "African Development Bank"
@@ -2918,7 +2974,7 @@
    "lane": "Labour migration",
    "signals_30d": 3,
    "signals_prev30d": 0,
-   "open_calls": 3,
+   "open_calls": 2,
    "top_funders": [
     "ILO",
     "GIZ"

@@ -1,16 +1,15 @@
 {
- "updated": "2026-12-14T21:52Z",
+ "updated": "2026-12-16T00:51Z",
  "log": [
-  "Google Alert 1: 1 read, 0 new active",
-  "Google Alert 2: 17 read, 9 new active",
+  "Google Alert 1: 0 read, 0 new active",
+  "Google Alert 2: 16 read, 7 new active",
   "Google Alert 3: 0 read, 0 new active",
-  "Google Alert 4: 1 read, 0 new active",
+  "Google Alert 4: 2 read, 0 new active",
   "Google Alert 5: 0 read, 0 new active",
-  "Google Alert 6: 1 read, 0 new active",
+  "Google Alert 6: 0 read, 0 new active",
   "fundsforNGOs: 64 read, 0 new active",
   "Mastercard Foundation: 39 read, 0 new active",
-  "World Bank procurement (Kenya): 100 read, 0 new active",
-  "Sheet: {\"added\":1}"
+  "World Bank procurement (Kenya): 100 read, 1 new active"
  ],
  "items": [
   {
@@ -1325,22 +1324,74 @@
    "funders": []
   },
   {
-   "id": "6641df7aa451",
+   "id": "1a784dd35ba3",
    "v": 2,
-   "first_seen": "2026-10-30",
-   "title": "Open Call: Tarbell Institutional Grants for AI Journalism - fundsforNGOs",
-   "link": "https://www2.fundsforngos.org/individuals/tarbell-center-institutional-grants-for-ai-journalism/",
-   "source": "Google Alert 6",
-   "score": 6,
+   "first_seen": "2026-12-16",
+   "title": "CFPs: MARM Partnership Grants for Mathematics Collaboration - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/cfps-marm-partnership-grants-for-mathematics-collaboration/",
+   "source": "Google Alert 2",
+   "score": 7,
    "deadline": "",
    "contacts": [],
    "kind": "Grant",
-   "lanes": [
-    "AI & digital skills"
-   ],
-   "funders": [
-    "European Union"
-   ]
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "fc5fb41380f2",
+   "v": 2,
+   "first_seen": "2026-12-16",
+   "title": "Call for Application: Caring to Survive Research Project for Creative Practitioners (Ukraine)",
+   "link": "https://www2.fundsforngos.org/cat/call-for-application-caring-to-survive-research-project-for-creative-practitioners-ukraine/",
+   "source": "Google Alert 2",
+   "score": 7,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "05da7e525b68",
+   "v": 2,
+   "first_seen": "2026-12-16",
+   "title": "Call for Proposals : UNCCD Land Heroes Initiative for Youth -Led Land Action",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-proposals-unccd-land-heroes-initiative-for-youth-led-land-action/",
+   "source": "Google Alert 2",
+   "score": 7,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "0575cac119a5",
+   "v": 2,
+   "first_seen": "2026-12-16",
+   "title": "Call for Participation: Youth Human Rights Challenge on Child Protection - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-participation-youth-human-rights-challenge-on-child-protection/",
+   "source": "Google Alert 2",
+   "score": 7,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "8998579d9459",
+   "v": 2,
+   "first_seen": "2026-12-16",
+   "title": "Open Call: Innovation Fund SME Grants for Low-Carbon Technology Projects",
+   "link": "https://www2.fundsforngos.org/fellowships/open-call-innovation-fund-sme-grants-for-low-carbon-technology-projects/",
+   "source": "Google Alert 2",
+   "score": 7,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
   },
   {
    "id": "32250e3e2f7a",
@@ -1931,6 +1982,20 @@
    "funders": []
   },
   {
+   "id": "c2604b4ca509",
+   "v": 2,
+   "first_seen": "2026-12-16",
+   "title": "RFAs: UKRI R/D Missions Accelerator Programme Local Opportunity Lab for NEET Young ...",
+   "link": "https://www2.fundsforngos.org/fellowships/rfas-ukri-r-d-missions-accelerator-programme-local-opportunity-lab-for-neet-young-people-united-kingdom/",
+   "source": "Google Alert 2",
+   "score": 6,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
    "id": "77adf16c82d1",
    "v": 2,
    "first_seen": "2026-11-05",
@@ -2482,9 +2547,52 @@
     "ILO",
     "UNDP"
    ]
+  },
+  {
+   "id": "c9e375ec7c65",
+   "v": 2,
+   "first_seen": "2026-12-16",
+   "title": "Open Call for Bharat Letter to Future Writing Competition (India) - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/open-call-for-bharat-letter-to-future-writing-competition-india/",
+   "source": "Google Alert 2",
+   "score": 4,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "0871aca1e76f",
+   "v": 2,
+   "first_seen": "2026-12-16",
+   "title": "Procurement and distribution of resource materials and vocational skills kit",
+   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487423",
+   "source": "World Bank procurement (Kenya)",
+   "score": 4,
+   "deadline": "",
+   "contacts": [],
+   "kind": "RFP",
+   "lanes": [
+    "Blue-collar & vocational"
+   ],
+   "funders": []
   }
  ],
  "signals": [
+  {
+   "id": "d17b1e0a14f4",
+   "date": "2026-12-16",
+   "title": "ILO and partners train 20 TVET instructors from Cambodia and Indonesia in new electric vehicle maintenance skills in China",
+   "link": "https://news.fundsforngos.org/2026/12/15/ilo-trains-20-tvet-instructors-cambodia-indonesia-nev-maintenance-china/",
+   "source": "fundsforNGOs",
+   "lanes": [
+    "Blue-collar & vocational"
+   ],
+   "funders": [
+    "ILO"
+   ]
+  },
   {
    "id": "f0bf9c3f3ad2",
    "date": "2026-12-11",
@@ -2921,7 +3029,7 @@
    "lane": "AI & digital skills",
    "signals_30d": 3,
    "signals_prev30d": 1,
-   "open_calls": 33,
+   "open_calls": 32,
    "top_funders": [
     "UNDP"
    ],
@@ -2939,10 +3047,12 @@
   },
   {
    "lane": "Blue-collar & vocational",
-   "signals_30d": 6,
+   "signals_30d": 7,
    "signals_prev30d": 2,
-   "open_calls": 21,
-   "top_funders": [],
+   "open_calls": 22,
+   "top_funders": [
+    "ILO"
+   ],
    "pitch": false,
    "asset": "bulk recruitment and employee outsourcing across manufacturing, construction and agriculture"
   },

@@ -1,17 +1,49 @@
 {
- "updated": "2026-12-16T00:51Z",
+ "updated": "2026-12-16T15:43Z",
  "log": [
   "Google Alert 1: 0 read, 0 new active",
-  "Google Alert 2: 16 read, 7 new active",
+  "Google Alert 2: 1 read, 0 new active",
   "Google Alert 3: 0 read, 0 new active",
-  "Google Alert 4: 2 read, 0 new active",
+  "Google Alert 4: 2 read, 1 new active",
   "Google Alert 5: 0 read, 0 new active",
   "Google Alert 6: 0 read, 0 new active",
   "fundsforNGOs: 64 read, 0 new active",
   "Mastercard Foundation: 39 read, 0 new active",
-  "World Bank procurement (Kenya): 100 read, 1 new active"
+  "World Bank procurement (Kenya): 100 read, 3 new active"
  ],
  "items": [
+  {
+   "id": "5856a6665eb1",
+   "v": 2,
+   "first_seen": "2026-12-16",
+   "title": "National Legal Consultant for Strengthening and improving the legislative framework for agriculture and rural development in the Republic of North Macedonia",
+   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487562",
+   "source": "World Bank procurement (Kenya)",
+   "score": 6,
+   "deadline": "2026-12-18",
+   "contacts": [],
+   "kind": "RFP",
+   "lanes": [
+    "Agri-food jobs"
+   ],
+   "funders": []
+  },
+  {
+   "id": "e7841ec0340c",
+   "v": 2,
+   "first_seen": "2026-12-16",
+   "title": "National Policy Development Consultant for Strengthening and improving the legislative framework for agriculture and rural development in the Republic of North Macedonia",
+   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487560",
+   "source": "World Bank procurement (Kenya)",
+   "score": 6,
+   "deadline": "2026-12-18",
+   "contacts": [],
+   "kind": "RFP",
+   "lanes": [
+    "Agri-food jobs"
+   ],
+   "funders": []
+  },
   {
    "id": "14a1575296cd",
    "v": 2,
@@ -66,6 +98,22 @@
    "first_seen": "2026-11-26",
    "title": "Equipment Procurement for Department of Agriculture and Rural Affairs (14th Contract 4rd Batch)\uff081.4.2\uff09",
    "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482792",
+   "source": "World Bank procurement (Kenya)",
+   "score": 6,
+   "deadline": "2026-12-24",
+   "contacts": [],
+   "kind": "RFP",
+   "lanes": [
+    "Agri-food jobs"
+   ],
+   "funders": []
+  },
+  {
+   "id": "cc789f54a81f",
+   "v": 2,
+   "first_seen": "2026-12-16",
+   "title": "International CAP Consultant for Strengthening and improving the legislative framework for agriculture and rural development in the Republic of North Macedonia",
+   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487556",
    "source": "World Bank procurement (Kenya)",
    "score": 6,
    "deadline": "2026-12-24",
@@ -2577,6 +2625,24 @@
     "Blue-collar & vocational"
    ],
    "funders": []
+  },
+  {
+   "id": "49c84b3a14ad",
+   "v": 2,
+   "first_seen": "2026-12-16",
+   "title": "Call for Expressions of Interest to Develop a Common Approach to Safeguards Across ...",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-expressions-of-interest-to-develop-a-common-approach-to-safeguards-across-carbon-markets/",
+   "source": "Google Alert 4",
+   "score": 4,
+   "deadline": "",
+   "contacts": [],
+   "kind": "EOI",
+   "lanes": [
+    "Graduate & youth employability"
+   ],
+   "funders": [
+    "USAID"
+   ]
   }
  ],
  "signals": [
@@ -2591,6 +2657,19 @@
    ],
    "funders": [
     "ILO"
+   ]
+  },
+  {
+   "id": "77779fb01e3d",
+   "date": "2026-12-16",
+   "title": "IFC and Banco Sabadell M\u00e9xico back up to US$120 million for sustainable, climate-resilient agriculture in Mexico",
+   "link": "https://news.fundsforngos.org/2026/12/16/ifc-backs-up-to-120-million-resilient-agriculture-mexico/",
+   "source": "fundsforNGOs",
+   "lanes": [
+    "Agri-food jobs"
+   ],
+   "funders": [
+    "IFC"
    ]
   },
   {
@@ -3058,9 +3137,9 @@
   },
   {
    "lane": "Agri-food jobs",
-   "signals_30d": 3,
+   "signals_30d": 4,
    "signals_prev30d": 11,
-   "open_calls": 58,
+   "open_calls": 61,
    "top_funders": [
     "IFC",
     "African Development Bank"
@@ -3072,7 +3151,7 @@
    "lane": "Graduate & youth employability",
    "signals_30d": 5,
    "signals_prev30d": 3,
-   "open_calls": 31,
+   "open_calls": 32,
    "top_funders": [
     "ILO",
     "African Development Bank"

@@ -1,15 +1,16 @@
 {
- "updated": "2026-12-16T15:43Z",
+ "updated": "2026-12-17T11:21Z",
  "log": [
   "Google Alert 1: 0 read, 0 new active",
-  "Google Alert 2: 1 read, 0 new active",
+  "Google Alert 2: 20 read, 5 new active",
   "Google Alert 3: 0 read, 0 new active",
-  "Google Alert 4: 2 read, 1 new active",
+  "Google Alert 4: 2 read, 0 new active",
   "Google Alert 5: 0 read, 0 new active",
-  "Google Alert 6: 0 read, 0 new active",
+  "Google Alert 6: 2 read, 2 new active",
   "fundsforNGOs: 64 read, 0 new active",
   "Mastercard Foundation: 39 read, 0 new active",
-  "World Bank procurement (Kenya): 100 read, 3 new active"
+  "World Bank procurement (Kenya): 100 read, 1 new active",
+  "Sheet: {\"added\":3}"
  ],
  "items": [
   {
@@ -671,6 +672,22 @@
    ]
   },
   {
+   "id": "6de565721284",
+   "v": 2,
+   "first_seen": "2026-12-17",
+   "title": "Open Call for Joint Agriculture and Food Research Projects - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/open-call-for-joint-agriculture-and-food-research-projects/",
+   "source": "Google Alert 2",
+   "score": 10,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [
+    "Agri-food jobs"
+   ],
+   "funders": []
+  },
+  {
    "id": "c2e9e3c7d9f7",
    "v": 2,
    "first_seen": "2026-11-03",
@@ -744,6 +761,20 @@
    "lanes": [
     "Agri-food jobs"
    ],
+   "funders": []
+  },
+  {
+   "id": "b441a8b6e5a5",
+   "v": 2,
+   "first_seen": "2026-12-17",
+   "title": "Applications Open for Youth &amp; Women, Peace and Security Fund - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/applications-open-for-youth-women-peace-and-security-fund/",
+   "source": "Google Alert 2",
+   "score": 9,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
    "funders": []
   },
   {
@@ -956,6 +987,20 @@
    "lanes": [
     "Graduate & youth employability"
    ],
+   "funders": []
+  },
+  {
+   "id": "9c8b13f43cb6",
+   "v": 2,
+   "first_seen": "2026-12-17",
+   "title": "Open Call: BCRUP Urban Climate Resilience Initiative ( Kenya ) - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/open-call-bcrup-urban-climate-resilience-initiative-kenya/",
+   "source": "Google Alert 2",
+   "score": 8,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
    "funders": []
   },
   {
@@ -1442,18 +1487,32 @@
    "funders": []
   },
   {
-   "id": "32250e3e2f7a",
+   "id": "9623272bf028",
    "v": 2,
-   "first_seen": "2026-11-01",
-   "title": "Recrutement d'un Cabinet d'Etudes pour un soutien \u00e0 promotion de l'Agriculture sensible \u00e0 la nutrition dans les espaces s\u00fbrs pour femmes et jeunes, fournir de l'\u00e9ducation nutritionnelle communautaire ",
-   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478353",
-   "source": "World Bank procurement (Kenya)",
-   "score": 6,
+   "first_seen": "2026-12-17",
+   "title": "Entries Open: Flood Mitigation Infrastructure Partner ( Kenya ) - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/entries-open-flood-mitigation-infrastructure-partner-kenya/",
+   "source": "Google Alert 2",
+   "score": 7,
    "deadline": "",
    "contacts": [],
-   "kind": "RFP",
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "6878a12a68cf",
+   "v": 2,
+   "first_seen": "2026-12-17",
+   "title": "Call for Proposals : Y-TEaM Programme for Young Graduates - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-proposals-y-team-programme-for-young-graduates/",
+   "source": "Google Alert 2",
+   "score": 7,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
    "lanes": [
-    "Agri-food jobs"
+    "Graduate & youth employability"
    ],
    "funders": []
   },
@@ -2041,6 +2100,22 @@
    "contacts": [],
    "kind": "Grant",
    "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "97f0b240f8a1",
+   "v": 2,
+   "first_seen": "2026-12-17",
+   "title": "Hurricane Beryl Recovery Project (Phase 2) - Greenhouse Specific Supplies - UV-stabilized plastic roofing, aluminate shade cloth, and other associated materials required for protected agriculture, env",
+   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00488044",
+   "source": "World Bank procurement (Kenya)",
+   "score": 6,
+   "deadline": "",
+   "contacts": [],
+   "kind": "RFP",
+   "lanes": [
+    "Agri-food jobs"
+   ],
    "funders": []
   },
   {
@@ -2643,6 +2718,40 @@
    "funders": [
     "USAID"
    ]
+  },
+  {
+   "id": "6c0379873302",
+   "v": 2,
+   "first_seen": "2026-12-17",
+   "title": "Applications Open for Memory Journeys School Competition (Italy) - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/applications-open-for-memory-journeys-school-competition-italy/",
+   "source": "Google Alert 6",
+   "score": 4,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [
+    "AI & digital skills"
+   ],
+   "funders": []
+  },
+  {
+   "id": "4ff70a1a5452",
+   "v": 2,
+   "first_seen": "2026-12-17",
+   "title": "Apply Now: Bella and Murray Ressler Digital Humanities Fellowship - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/apply-now-bella-and-murray-ressler-digital-humanities-fellowship/",
+   "source": "Google Alert 6",
+   "score": 4,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [
+    "AI & digital skills"
+   ],
+   "funders": [
+    "USAID"
+   ]
   }
  ],
  "signals": [
@@ -3108,7 +3217,7 @@
    "lane": "AI & digital skills",
    "signals_30d": 3,
    "signals_prev30d": 1,
-   "open_calls": 32,
+   "open_calls": 34,
    "top_funders": [
     "UNDP"
    ],
@@ -3139,7 +3248,7 @@
    "lane": "Agri-food jobs",
    "signals_30d": 4,
    "signals_prev30d": 11,
-   "open_calls": 61,
+   "open_calls": 62,
    "top_funders": [
     "IFC",
     "African Development Bank"
@@ -3149,9 +3258,9 @@
   },
   {
    "lane": "Graduate & youth employability",
-   "signals_30d": 5,
-   "signals_prev30d": 3,
-   "open_calls": 32,
+   "signals_30d": 4,
+   "signals_prev30d": 4,
+   "open_calls": 33,
    "top_funders": [
     "ILO",
     "African Development Bank"
@@ -3161,8 +3270,8 @@
   },
   {
    "lane": "Labour migration",
-   "signals_30d": 3,
-   "signals_prev30d": 0,
+   "signals_30d": 2,
+   "signals_prev30d": 1,
    "open_calls": 2,
    "top_funders": [
     "ILO",

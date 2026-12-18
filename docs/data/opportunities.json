@@ -1,16 +1,15 @@
 {
- "updated": "2026-12-17T11:21Z",
+ "updated": "2026-12-18T10:53Z",
  "log": [
-  "Google Alert 1: 0 read, 0 new active",
-  "Google Alert 2: 20 read, 5 new active",
-  "Google Alert 3: 0 read, 0 new active",
+  "Google Alert 1: 1 read, 0 new active",
+  "Google Alert 2: 3 read, 0 new active",
+  "Google Alert 3: 2 read, 0 new active",
   "Google Alert 4: 2 read, 0 new active",
-  "Google Alert 5: 0 read, 0 new active",
-  "Google Alert 6: 2 read, 2 new active",
+  "Google Alert 5: 1 read, 0 new active",
+  "Google Alert 6: 0 read, 0 new active",
   "fundsforNGOs: 64 read, 0 new active",
   "Mastercard Foundation: 39 read, 0 new active",
-  "World Bank procurement (Kenya): 100 read, 1 new active",
-  "Sheet: {\"added\":3}"
+  "World Bank procurement (Kenya): 100 read, 0 new active"
  ],
  "items": [
   {
@@ -1001,39 +1000,6 @@
    "contacts": [],
    "kind": "Grant",
    "lanes": [],
-   "funders": []
-  },
-  {
-   "id": "fd8dba926d5f",
-   "v": 2,
-   "first_seen": "2026-11-02",
-   "title": "EBK&#39;s prolonged board vacancy exposes deeper frustrations among Kenya&#39;s engineers",
-   "link": "https://mjengohub.co.ke/articles/industry-insights/ebks-prolonged-board-vacancy-exposes-deeper-frustrations-among-kenyas-engineers",
-   "source": "Google Alert 3",
-   "score": 7,
-   "deadline": "",
-   "contacts": [],
-   "kind": "RFP",
-   "lanes": [
-    "AI & digital skills",
-    "Graduate & youth employability"
-   ],
-   "funders": []
-  },
-  {
-   "id": "99fb619a4f4e",
-   "v": 2,
-   "first_seen": "2026-11-02",
-   "title": "Construction and Development of Women and youth led agribusiness firms on the drip irrigation system , Solar pumping system, fencing of the 5 hectare gardens and bole hold drip and shades for the gard",
-   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478529",
-   "source": "World Bank procurement (Kenya)",
-   "score": 7,
-   "deadline": "",
-   "contacts": [],
-   "kind": "RFP",
-   "lanes": [
-    "Agri-food jobs"
-   ],
    "funders": []
   },
   {
@@ -2353,97 +2319,6 @@
    "funders": []
   },
   {
-   "id": "23709e491d38",
-   "v": 2,
-   "first_seen": "2026-11-02",
-   "title": "EBRD and EU provide \u20ac10 million to expand microfinance for Montenegro\u2019s MSMEs via Alter Modus, targeting women- and youth-led businesses",
-   "link": "https://news.fundsforngos.org/2026/11/02/ebrd-eu-10-million-expand-microfinance-montenegro-alter-modus/",
-   "source": "fundsforNGOs",
-   "score": 4,
-   "deadline": "",
-   "contacts": [],
-   "kind": "RFP",
-   "lanes": [
-    "Agri-food jobs"
-   ],
-   "funders": [
-    "World Bank",
-    "African Development Bank",
-    "European Union",
-    "ILO",
-    "IFC"
-   ]
-  },
-  {
-   "id": "e1cce5cd8299",
-   "v": 2,
-   "first_seen": "2026-11-02",
-   "title": "EBRD to lend up to US$25 million to expand youth entrepreneurship lending in Uzbekistan through Davr Bank",
-   "link": "https://news.fundsforngos.org/2026/11/02/ebrd-loan-up-to-us25-million-youth-entrepreneurship-davr-bank-uzbekistan/",
-   "source": "fundsforNGOs",
-   "score": 4,
-   "deadline": "",
-   "contacts": [],
-   "kind": "RFP",
-   "lanes": [
-    "Agri-food jobs",
-    "Graduate & youth employability"
-   ],
-   "funders": [
-    "World Bank",
-    "African Development Bank",
-    "ILO",
-    "IFC"
-   ]
-  },
-  {
-   "id": "8418b37c1935",
-   "v": 2,
-   "first_seen": "2026-11-02",
-   "title": "ILO presents results from EU-Bangladesh Talent Partnership, training 1,000+ workers and recommending faster skills recognition for EU Member States",
-   "link": "https://news.fundsforngos.org/2026/11/02/ilo-eu-bangladesh-talent-partnership-results-skills-recognition-recommendations/",
-   "source": "fundsforNGOs",
-   "score": 4,
-   "deadline": "",
-   "contacts": [],
-   "kind": "RFP",
-   "lanes": [
-    "Blue-collar & vocational",
-    "Agri-food jobs",
-    "Labour migration",
-    "Workforce & HR capacity"
-   ],
-   "funders": [
-    "World Bank",
-    "African Development Bank",
-    "European Union",
-    "ILO",
-    "IFC"
-   ]
-  },
-  {
-   "id": "3542626327d0",
-   "v": 2,
-   "first_seen": "2026-11-02",
-   "title": "EIB Global and Dashen Bank unlock \u20ac40 million for green agribusiness and women-led enterprises in Ethiopia",
-   "link": "https://news.fundsforngos.org/2026/11/02/eib-global-dashen-bank-unlock-40-million-green-agribusiness-women-ethiopia/",
-   "source": "fundsforNGOs",
-   "score": 4,
-   "deadline": "",
-   "contacts": [],
-   "kind": "RFP",
-   "lanes": [
-    "Agri-food jobs"
-   ],
-   "funders": [
-    "World Bank",
-    "African Development Bank",
-    "European Union",
-    "ILO",
-    "IFC"
-   ]
-  },
-  {
    "id": "ed1afe2cee0f",
    "v": 2,
    "first_seen": "2026-11-03",
@@ -2755,6 +2630,17 @@
   }
  ],
  "signals": [
+  {
+   "id": "114afb17ad48",
+   "date": "2026-12-18",
+   "title": "MUORIA - The Star",
+   "link": "https://www.the-star.co.ke/topic/MUORIA",
+   "source": "Google Alert 1",
+   "lanes": [
+    "Blue-collar & vocational"
+   ],
+   "funders": []
+  },
   {
    "id": "d17b1e0a14f4",
    "date": "2026-12-16",
@@ -3215,9 +3101,9 @@
  "trends": [
   {
    "lane": "AI & digital skills",
-   "signals_30d": 3,
-   "signals_prev30d": 1,
-   "open_calls": 34,
+   "signals_30d": 2,
+   "signals_prev30d": 2,
+   "open_calls": 33,
    "top_funders": [
     "UNDP"
    ],
@@ -3235,9 +3121,9 @@
   },
   {
    "lane": "Blue-collar & vocational",
-   "signals_30d": 7,
+   "signals_30d": 8,
    "signals_prev30d": 2,
-   "open_calls": 22,
+   "open_calls": 21,
    "top_funders": [
     "ILO"
    ],
@@ -3248,7 +3134,7 @@
    "lane": "Agri-food jobs",
    "signals_30d": 4,
    "signals_prev30d": 11,
-   "open_calls": 62,
+   "open_calls": 57,
    "top_funders": [
     "IFC",
     "African Development Bank"
@@ -3260,7 +3146,7 @@
    "lane": "Graduate & youth employability",
    "signals_30d": 4,
    "signals_prev30d": 4,
-   "open_calls": 33,
+   "open_calls": 31,
    "top_funders": [
     "ILO",
     "African Development Bank"
@@ -3272,7 +3158,7 @@
    "lane": "Labour migration",
    "signals_30d": 2,
    "signals_prev30d": 1,
-   "open_calls": 2,
+   "open_calls": 1,
    "top_funders": [
     "ILO",
     "GIZ"
@@ -3284,7 +3170,7 @@
    "lane": "Workforce & HR capacity",
    "signals_30d": 0,
    "signals_prev30d": 0,
-   "open_calls": 8,
+   "open_calls": 7,
    "top_funders": [],
    "pitch": false,
    "asset": "HR consulting, payroll and training for NGOs and SMEs"

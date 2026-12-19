@@ -1,49 +1,17 @@
 {
- "updated": "2026-12-18T10:53Z",
+ "updated": "2026-12-19T10:24Z",
  "log": [
-  "Google Alert 1: 1 read, 0 new active",
-  "Google Alert 2: 3 read, 0 new active",
-  "Google Alert 3: 2 read, 0 new active",
-  "Google Alert 4: 2 read, 0 new active",
-  "Google Alert 5: 1 read, 0 new active",
-  "Google Alert 6: 0 read, 0 new active",
+  "Google Alert 1: 0 read, 0 new active",
+  "Google Alert 2: 2 read, 0 new active",
+  "Google Alert 3: 0 read, 0 new active",
+  "Google Alert 4: 1 read, 0 new active",
+  "Google Alert 5: 0 read, 0 new active",
+  "Google Alert 6: 1 read, 1 new active",
   "fundsforNGOs: 64 read, 0 new active",
   "Mastercard Foundation: 39 read, 0 new active",
   "World Bank procurement (Kenya): 100 read, 0 new active"
  ],
  "items": [
-  {
-   "id": "5856a6665eb1",
-   "v": 2,
-   "first_seen": "2026-12-16",
-   "title": "National Legal Consultant for Strengthening and improving the legislative framework for agriculture and rural development in the Republic of North Macedonia",
-   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487562",
-   "source": "World Bank procurement (Kenya)",
-   "score": 6,
-   "deadline": "2026-12-18",
-   "contacts": [],
-   "kind": "RFP",
-   "lanes": [
-    "Agri-food jobs"
-   ],
-   "funders": []
-  },
-  {
-   "id": "e7841ec0340c",
-   "v": 2,
-   "first_seen": "2026-12-16",
-   "title": "National Policy Development Consultant for Strengthening and improving the legislative framework for agriculture and rural development in the Republic of North Macedonia",
-   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487560",
-   "source": "World Bank procurement (Kenya)",
-   "score": 6,
-   "deadline": "2026-12-18",
-   "contacts": [],
-   "kind": "RFP",
-   "lanes": [
-    "Agri-food jobs"
-   ],
-   "funders": []
-  },
   {
    "id": "14a1575296cd",
    "v": 2,
@@ -687,25 +655,6 @@
    "funders": []
   },
   {
-   "id": "c2e9e3c7d9f7",
-   "v": 2,
-   "first_seen": "2026-11-03",
-   "title": "How Kenyans can move to Canada, Australia and Germany without a job offer - K24 Digital",
-   "link": "https://k24.digital/lifestyle/life-hacks/how-kenyans-can-move-to-canada-australia-and-germany-without-a-job-offer",
-   "source": "Google Alert 3",
-   "score": 9,
-   "deadline": "",
-   "contacts": [],
-   "kind": "EOI",
-   "lanes": [
-    "Blue-collar & vocational"
-   ],
-   "funders": [
-    "European Union",
-    "Safaricom"
-   ]
-  },
-  {
    "id": "153ad94ee59f",
    "v": 2,
    "first_seen": "2026-12-10",
@@ -774,22 +723,6 @@
    "contacts": [],
    "kind": "Grant",
    "lanes": [],
-   "funders": []
-  },
-  {
-   "id": "b32916813234",
-   "v": 2,
-   "first_seen": "2026-11-03",
-   "title": "CFAs: Beneficiary Grant for Coffee Quality Infrastructure and Extension Services ( Kenya )",
-   "link": "https://www2.fundsforngos.org/infrastructure-support/beneficiary-grant-for-coffee-quality-infrastructure-and-extension-services/",
-   "source": "Google Alert 2",
-   "score": 8,
-   "deadline": "",
-   "contacts": [],
-   "kind": "Grant",
-   "lanes": [
-    "Agri-food jobs"
-   ],
    "funders": []
   },
   {
@@ -1000,52 +933,6 @@
    "contacts": [],
    "kind": "Grant",
    "lanes": [],
-   "funders": []
-  },
-  {
-   "id": "7c7f39b6362a",
-   "v": 2,
-   "first_seen": "2026-11-03",
-   "title": "Kenya : Turn Your Ideas into Impact with Grants and Growth Opportunities - fundsforNGOs",
-   "link": "https://www2.fundsforngos.org/listing/kenya-turn-your-ideas-into-impact-with-grants-and-growth-opportunities/",
-   "source": "Google Alert 2",
-   "score": 7,
-   "deadline": "",
-   "contacts": [],
-   "kind": "Grant",
-   "lanes": [],
-   "funders": []
-  },
-  {
-   "id": "2b169525c264",
-   "v": 2,
-   "first_seen": "2026-11-03",
-   "title": "Construction and Development of Women and youth led agribusiness firms on the drip irrigation system , Solar pumping system, fencing of the 5 hectare gardens and bole hold drip and shades for the gard",
-   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478798",
-   "source": "World Bank procurement (Kenya)",
-   "score": 7,
-   "deadline": "",
-   "contacts": [],
-   "kind": "RFP",
-   "lanes": [
-    "Agri-food jobs"
-   ],
-   "funders": []
-  },
-  {
-   "id": "903fc004f646",
-   "v": 2,
-   "first_seen": "2026-11-03",
-   "title": "Construction and Development of Women and youth led agribusiness firms on the drip irrigation system , Solar pumping system, fencing of the 5 hectare gardens and bole hold drip and shades for the gard",
-   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478759",
-   "source": "World Bank procurement (Kenya)",
-   "score": 7,
-   "deadline": "",
-   "contacts": [],
-   "kind": "RFP",
-   "lanes": [
-    "Agri-food jobs"
-   ],
    "funders": []
   },
   {
@@ -2319,20 +2206,6 @@
    "funders": []
   },
   {
-   "id": "ed1afe2cee0f",
-   "v": 2,
-   "first_seen": "2026-11-03",
-   "title": "South Africa: 20+ New Grants for NGOs, Healthcare, Conservation, Green Innovation and ...",
-   "link": "https://www2.fundsforngos.org/listing/south-africa-20-new-grants-for-ngos-healthcare-conservation-green-innovation-and-youth-entrepreneurs/",
-   "source": "Google Alert 2",
-   "score": 4,
-   "deadline": "",
-   "contacts": [],
-   "kind": "Grant",
-   "lanes": [],
-   "funders": []
-  },
-  {
    "id": "f899a75b4fae",
    "v": 2,
    "first_seen": "2026-11-06",
@@ -2627,9 +2500,42 @@
    "funders": [
     "USAID"
    ]
+  },
+  {
+   "id": "c75bc0c99125",
+   "v": 2,
+   "first_seen": "2026-12-19",
+   "title": "Standard bank and South Africa&#39;s NRF commit r100 million to research chairs targeting ...",
+   "link": "https://africasustainabilitymatters.com/standard-bank-and-south-africas-nrf-commit-r100-million-to-research-chairs-targeting-africas-development-challenges/",
+   "source": "Google Alert 6",
+   "score": 4,
+   "deadline": "",
+   "contacts": [
+    "africa.sustainabilitymatters@gmail.com"
+   ],
+   "kind": "Grant",
+   "lanes": [
+    "AI & digital skills"
+   ],
+   "funders": [
+    "ILO"
+   ]
   }
  ],
  "signals": [
+  {
+   "id": "eddab99736e6",
+   "date": "2026-12-19",
+   "title": "Murekatete Clemence Scaling Poultry Farming in Rwanda: Clemence\u2019s Journey from Startup to Supplier Agriculture Rwanda Scaling Poultry Farming in Rwanda: Clemence\u2019s Journey from Startup to Supplier Rwa",
+   "link": "https://mastercardfdn.org/en/what-we-do/impact-stories/scaling-poultry-farming-in-rwanda-clemences-journey-from-startup-to-supplier/",
+   "source": "Mastercard Foundation",
+   "lanes": [
+    "Agri-food jobs"
+   ],
+   "funders": [
+    "Mastercard Foundation"
+   ]
+  },
   {
    "id": "114afb17ad48",
    "date": "2026-12-18",
@@ -3103,7 +3009,7 @@
    "lane": "AI & digital skills",
    "signals_30d": 2,
    "signals_prev30d": 2,
-   "open_calls": 33,
+   "open_calls": 34,
    "top_funders": [
     "UNDP"
    ],
@@ -3123,7 +3029,7 @@
    "lane": "Blue-collar & vocational",
    "signals_30d": 8,
    "signals_prev30d": 2,
-   "open_calls": 21,
+   "open_calls": 20,
    "top_funders": [
     "ILO"
    ],
@@ -3133,10 +3039,11 @@
   {
    "lane": "Agri-food jobs",
    "signals_30d": 4,
-   "signals_prev30d": 11,
-   "open_calls": 57,
+   "signals_prev30d": 12,
+   "open_calls": 52,
    "top_funders": [
     "IFC",
+    "Mastercard Foundation",
     "African Development Bank"
    ],
    "pitch": false,

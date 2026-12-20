@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T10:24Z",
+ "updated": "2026-12-20T10:30Z",
  "log": [
-  "Google Alert 1: 0 read, 0 new active",
-  "Google Alert 2: 2 read, 0 new active",
+  "Google Alert 1: 3 read, 1 new active",
+  "Google Alert 2: 0 read, 0 new active",
   "Google Alert 3: 0 read, 0 new active",
-  "Google Alert 4: 1 read, 0 new active",
-  "Google Alert 5: 0 read, 0 new active",
+  "Google Alert 4: 0 read, 0 new active",
+  "Google Alert 5: 1 read, 0 new active",
   "Google Alert 6: 1 read, 1 new active",
   "fundsforNGOs: 64 read, 0 new active",
   "Mastercard Foundation: 39 read, 0 new active",
@@ -158,6 +158,26 @@
    "lanes": [],
    "funders": [
     "European Union"
+   ]
+  },
+  {
+   "id": "b873baf8b407",
+   "v": 2,
+   "first_seen": "2026-12-20",
+   "title": "Call for Applications: Denmark Grant Fund for NGOs and Grassroots - MSME Africa",
+   "link": "https://msmeafricaonline.com/call-for-applications-denmark-grant-fund-for-ngos-and-grassroots-organizations-in-8-west-african-countries-up-to-dkk-1million/",
+   "source": "Google Alert 6",
+   "score": 5,
+   "deadline": "2027-01-12",
+   "contacts": [],
+   "kind": "RFP",
+   "lanes": [
+    "AI & digital skills",
+    "Agri-food jobs",
+    "Graduate & youth employability"
+   ],
+   "funders": [
+    "World Bank"
    ]
   },
   {
@@ -724,27 +744,6 @@
    "kind": "Grant",
    "lanes": [],
    "funders": []
-  },
-  {
-   "id": "4d0d89f9184b",
-   "v": 2,
-   "first_seen": "2026-11-04",
-   "title": "Call for Applications: Fund for Innovation in Development Offers Grants of - MSME Africa",
-   "link": "https://msmeafricaonline.com/call-for-applications-fund-for-innovation-in-development-offers-grants-of-up-to-e4-million-for-innovative-projects/",
-   "source": "Google Alert 6",
-   "score": 8,
-   "deadline": "",
-   "contacts": [],
-   "kind": "Grant",
-   "lanes": [
-    "AI & digital skills",
-    "Agri-food jobs",
-    "Graduate & youth employability"
-   ],
-   "funders": [
-    "World Bank",
-    "ILO"
-   ]
   },
   {
    "id": "99cdaf230f5c",
@@ -1365,6 +1364,25 @@
    "contacts": [],
    "kind": "Grant",
    "lanes": [
+    "Graduate & youth employability"
+   ],
+   "funders": []
+  },
+  {
+   "id": "b4d1dd8c6f56",
+   "v": 2,
+   "first_seen": "2026-12-20",
+   "title": "Grade 10 placement results to be released on December 20, Ogamba announces",
+   "link": "https://educationnews.co.ke/news/grade-10-placement-results-to-be-released-on-december-20-ogamba-announces",
+   "source": "Google Alert 1",
+   "score": 7,
+   "deadline": "",
+   "contacts": [
+    "news@educationnews.co.ke"
+   ],
+   "kind": "Grant",
+   "lanes": [
+    "Blue-collar & vocational",
     "Graduate & youth employability"
    ],
    "funders": []
@@ -2524,6 +2542,18 @@
  ],
  "signals": [
   {
+   "id": "c1e29fce8ab6",
+   "date": "2026-12-20",
+   "title": "Kenya steps up efforts to link TVET graduates to jobs abroad - The Standard",
+   "link": "https://www.standardmedia.co.ke/business/education/article/2001563412/kenya-steps-up-efforts-to-link-tvet-graduates-to-jobs-abroad",
+   "source": "Google Alert 1",
+   "lanes": [
+    "Blue-collar & vocational",
+    "Graduate & youth employability"
+   ],
+   "funders": []
+  },
+  {
    "id": "eddab99736e6",
    "date": "2026-12-19",
    "title": "Murekatete Clemence Scaling Poultry Farming in Rwanda: Clemence\u2019s Journey from Startup to Supplier Agriculture Rwanda Scaling Poultry Farming in Rwanda: Clemence\u2019s Journey from Startup to Supplier Rwa",
@@ -3027,9 +3057,9 @@
   },
   {
    "lane": "Blue-collar & vocational",
-   "signals_30d": 8,
+   "signals_30d": 9,
    "signals_prev30d": 2,
-   "open_calls": 20,
+   "open_calls": 21,
    "top_funders": [
     "ILO"
    ],
@@ -3051,9 +3081,9 @@
   },
   {
    "lane": "Graduate & youth employability",
-   "signals_30d": 4,
+   "signals_30d": 5,
    "signals_prev30d": 4,
-   "open_calls": 31,
+   "open_calls": 32,
    "top_funders": [
     "ILO",
     "African Development Bank"

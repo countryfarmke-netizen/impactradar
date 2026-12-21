@@ -1,33 +1,17 @@
 {
- "updated": "2026-12-20T10:30Z",
+ "updated": "2026-12-21T12:29Z",
  "log": [
-  "Google Alert 1: 3 read, 1 new active",
-  "Google Alert 2: 0 read, 0 new active",
+  "Google Alert 1: 0 read, 0 new active",
+  "Google Alert 2: 12 read, 7 new active",
   "Google Alert 3: 0 read, 0 new active",
   "Google Alert 4: 0 read, 0 new active",
-  "Google Alert 5: 1 read, 0 new active",
-  "Google Alert 6: 1 read, 1 new active",
+  "Google Alert 5: 0 read, 0 new active",
+  "Google Alert 6: 0 read, 0 new active",
   "fundsforNGOs: 64 read, 0 new active",
   "Mastercard Foundation: 39 read, 0 new active",
   "World Bank procurement (Kenya): 100 read, 0 new active"
  ],
  "items": [
-  {
-   "id": "14a1575296cd",
-   "v": 2,
-   "first_seen": "2026-11-19",
-   "title": "Construction of Dhobley District Livestock and Agriculture markets, Jubaland State of Somalia",
-   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482404",
-   "source": "World Bank procurement (Kenya)",
-   "score": 6,
-   "deadline": "2026-12-20",
-   "contacts": [],
-   "kind": "RFP",
-   "lanes": [
-    "Agri-food jobs"
-   ],
-   "funders": []
-  },
   {
    "id": "1ecfc9a09e34",
    "v": 2,
@@ -230,31 +214,6 @@
     "Mastercard Foundation",
     "World Bank",
     "ILO"
-   ]
-  },
-  {
-   "id": "fbfb088a4b06",
-   "v": 2,
-   "first_seen": "2026-11-05",
-   "title": "Digital skills in Kenya face a changing jobs market - TechTrendsKE",
-   "link": "https://techtrendske.co.ke/2026/11/04/digital-skills-kenya/",
-   "source": "Google Alert 1",
-   "score": 15,
-   "deadline": "",
-   "contacts": [
-    "george@techtrendsmedia.co.ke",
-    "info@techtrendsmedia.co.ke"
-   ],
-   "kind": "RFP",
-   "lanes": [
-    "AI & digital skills",
-    "Blue-collar & vocational",
-    "Workforce & HR capacity"
-   ],
-   "funders": [
-    "Microsoft",
-    "UNDP",
-    "Safaricom"
    ]
   },
   {
@@ -1990,19 +1949,17 @@
    "funders": []
   },
   {
-   "id": "77adf16c82d1",
+   "id": "528899c1a8bf",
    "v": 2,
-   "first_seen": "2026-11-05",
-   "title": "Specialized Training of 100 Women Entrepreneurs in Agribusiness and Horticulture in Rubanda District",
-   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479217",
-   "source": "World Bank procurement (Kenya)",
-   "score": 5,
+   "first_seen": "2026-12-21",
+   "title": "Call for Proposals : Strengthening Civil Society, Inclusive Dialogue and Women&#39;s ... - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-proposals-strengthening-civil-society-inclusive-dialogue-and-womens-participation-in-peacebuilding-kyrgyzstan/",
+   "source": "Google Alert 2",
+   "score": 6,
    "deadline": "",
    "contacts": [],
-   "kind": "RFP",
-   "lanes": [
-    "Agri-food jobs"
-   ],
+   "kind": "Grant",
+   "lanes": [],
    "funders": []
   },
   {
@@ -2221,6 +2178,92 @@
    "contacts": [],
    "kind": "Grant",
    "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "991c2d90bdc3",
+   "v": 2,
+   "first_seen": "2026-12-21",
+   "title": "Apply now for Innovation in Transition Labs for Future Living Environments in Sweden",
+   "link": "https://www2.fundsforngos.org/fellowships/apply-now-for-innovation-in-transition-labs-for-future-living-environments-in-sweden/",
+   "source": "Google Alert 2",
+   "score": 5,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "f6630bb711cc",
+   "v": 2,
+   "first_seen": "2026-12-21",
+   "title": "Call for Project Proposals: European Solidarity Corps - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-project-proposals-european-solidarity-corps/",
+   "source": "Google Alert 2",
+   "score": 5,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "ecd58fafc21f",
+   "v": 2,
+   "first_seen": "2026-12-21",
+   "title": "Call for Applications: Civil Society Funding Opportunity 2027-2029 - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-applications-civil-society-funding-opportunity-2027-2029/",
+   "source": "Google Alert 2",
+   "score": 5,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "bd3e9185c9f3",
+   "v": 2,
+   "first_seen": "2026-12-21",
+   "title": "Call for Proposals : Mobilising Innovation Collaboration with Ukraine (Sweden)",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-proposals-mobilising-innovation-collaboration-with-ukraine-sweden/",
+   "source": "Google Alert 2",
+   "score": 5,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "268ba29ce334",
+   "v": 2,
+   "first_seen": "2026-12-21",
+   "title": "RFAs: Coordination of Transition Labs for Future Living Environments Grant (Sweden)",
+   "link": "https://www2.fundsforngos.org/fellowships/rfas-coordination-of-transition-labs-for-future-living-environments-grant-sweden/",
+   "source": "Google Alert 2",
+   "score": 5,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "2ff180f9de4f",
+   "v": 2,
+   "first_seen": "2026-12-21",
+   "title": "Call for Applications: IOTPD Philippe Braunschweig Grant - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/employment-labor-2/call-for-applications-iotpd-philippe-braunschweig-grant/",
+   "source": "Google Alert 2",
+   "score": 5,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [
+    "Agri-food jobs"
+   ],
    "funders": []
   },
   {
@@ -2541,6 +2584,19 @@
   }
  ],
  "signals": [
+  {
+   "id": "dfeb2b60c0eb",
+   "date": "2026-12-21",
+   "title": "ILO issues new guidance on fair recruitment via bilateral labour migration agreements to protect migrant workers",
+   "link": "https://news.fundsforngos.org/2026/12/21/ilo-guidance-fair-recruitment-bilateral-labour-migration-agreements/",
+   "source": "fundsforNGOs",
+   "lanes": [
+    "Labour migration"
+   ],
+   "funders": [
+    "ILO"
+   ]
+  },
   {
    "id": "c1e29fce8ab6",
    "date": "2026-12-20",
@@ -3038,8 +3094,8 @@
   {
    "lane": "AI & digital skills",
    "signals_30d": 2,
-   "signals_prev30d": 2,
-   "open_calls": 34,
+   "signals_prev30d": 1,
+   "open_calls": 33,
    "top_funders": [
     "UNDP"
    ],
@@ -3059,7 +3115,7 @@
    "lane": "Blue-collar & vocational",
    "signals_30d": 9,
    "signals_prev30d": 2,
-   "open_calls": 21,
+   "open_calls": 20,
    "top_funders": [
     "ILO"
    ],
@@ -3069,8 +3125,8 @@
   {
    "lane": "Agri-food jobs",
    "signals_30d": 4,
-   "signals_prev30d": 12,
-   "open_calls": 52,
+   "signals_prev30d": 6,
+   "open_calls": 51,
    "top_funders": [
     "IFC",
     "Mastercard Foundation",
@@ -3082,7 +3138,7 @@
   {
    "lane": "Graduate & youth employability",
    "signals_30d": 5,
-   "signals_prev30d": 4,
+   "signals_prev30d": 3,
    "open_calls": 32,
    "top_funders": [
     "ILO",
@@ -3093,21 +3149,21 @@
   },
   {
    "lane": "Labour migration",
-   "signals_30d": 2,
+   "signals_30d": 3,
    "signals_prev30d": 1,
    "open_calls": 1,
    "top_funders": [
     "ILO",
     "GIZ"
    ],
-   "pitch": false,
+   "pitch": true,
    "asset": "immigration, work-permit and contracting compliance services"
   },
   {
    "lane": "Workforce & HR capacity",
    "signals_30d": 0,
    "signals_prev30d": 0,
-   "open_calls": 7,
+   "open_calls": 6,
    "top_funders": [],
    "pitch": false,
    "asset": "HR consulting, payroll and training for NGOs and SMEs"

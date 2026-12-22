@@ -1,15 +1,16 @@
 {
- "updated": "2026-12-21T12:29Z",
+ "updated": "2026-12-22T12:20Z",
  "log": [
   "Google Alert 1: 0 read, 0 new active",
-  "Google Alert 2: 12 read, 7 new active",
-  "Google Alert 3: 0 read, 0 new active",
+  "Google Alert 2: 0 read, 0 new active",
+  "Google Alert 3: 1 read, 1 new active",
   "Google Alert 4: 0 read, 0 new active",
   "Google Alert 5: 0 read, 0 new active",
-  "Google Alert 6: 0 read, 0 new active",
+  "Google Alert 6: 1 read, 1 new active",
   "fundsforNGOs: 64 read, 0 new active",
   "Mastercard Foundation: 39 read, 0 new active",
-  "World Bank procurement (Kenya): 100 read, 0 new active"
+  "World Bank procurement (Kenya): 100 read, 0 new active",
+  "Sheet: {\"added\":1}"
  ],
  "items": [
   {
@@ -107,6 +108,25 @@
     "AI & digital skills"
    ],
    "funders": []
+  },
+  {
+   "id": "82a60fe88354",
+   "v": 2,
+   "first_seen": "2026-12-22",
+   "title": "Call for expression of interest : Digital Skills Trainer (Consultancy) - Kenya - ReliefWeb",
+   "link": "https://reliefweb.int/job/4243863/call-expression-interest-digital-skills-trainer-consultancy",
+   "source": "Google Alert 3",
+   "score": 8,
+   "deadline": "2027-01-04",
+   "contacts": [],
+   "kind": "EOI",
+   "lanes": [
+    "AI & digital skills",
+    "Workforce & HR capacity"
+   ],
+   "funders": [
+    "Microsoft"
+   ]
   },
   {
    "id": "36e5c322a647",
@@ -1347,6 +1367,22 @@
    "funders": []
   },
   {
+   "id": "4b0ae05e3a7a",
+   "v": 2,
+   "first_seen": "2026-12-22",
+   "title": "Call for Applications: Youth Leadership Program (Rwanda) - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-applications-youth-leadership-program-rwanda/",
+   "source": "Google Alert 6",
+   "score": 7,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [
+    "AI & digital skills"
+   ],
+   "funders": []
+  },
+  {
    "id": "372ccfae9931",
    "v": 2,
    "first_seen": "2026-11-08",
@@ -2267,22 +2303,6 @@
    "funders": []
   },
   {
-   "id": "f899a75b4fae",
-   "v": 2,
-   "first_seen": "2026-11-06",
-   "title": "Call for Proposals : Gender-Responsive Climate Solutions Microprojects in Burkina Faso",
-   "link": "https://www2.fundsforngos.org/environment-2/call-for-proposals-gender-sensitive-climate-solutions-microprojects-by-wep/",
-   "source": "Google Alert 6",
-   "score": 4,
-   "deadline": "",
-   "contacts": [],
-   "kind": "Grant",
-   "lanes": [
-    "AI & digital skills"
-   ],
-   "funders": []
-  },
-  {
    "id": "a90fc3f81206",
    "v": 2,
    "first_seen": "2026-11-08",
@@ -2584,6 +2604,32 @@
   }
  ],
  "signals": [
+  {
+   "id": "675421d74b7b",
+   "date": "2026-12-22",
+   "title": "AfDB approves \u20ac182.08 million for agriculture support and safe water in C\u00f4te d\u2019Ivoire",
+   "link": "https://news.fundsforngos.org/2026/12/22/afdb-approves-euro-182-08-million-agriculture-water-cote-d-ivoire/",
+   "source": "fundsforNGOs",
+   "lanes": [
+    "Agri-food jobs"
+   ],
+   "funders": [
+    "AfDB"
+   ]
+  },
+  {
+   "id": "3cb4d037b27c",
+   "date": "2026-12-22",
+   "title": "African Development Bank approves US$107.2 million for Burkina Faso to cushion farmers from energy and agricultural shocks",
+   "link": "https://news.fundsforngos.org/2026/12/22/afdb-approves-107-2m-to-support-burkina-faso-farmers/",
+   "source": "fundsforNGOs",
+   "lanes": [
+    "Agri-food jobs"
+   ],
+   "funders": [
+    "African Development Bank"
+   ]
+  },
   {
    "id": "dfeb2b60c0eb",
    "date": "2026-12-21",
@@ -3095,7 +3141,7 @@
    "lane": "AI & digital skills",
    "signals_30d": 2,
    "signals_prev30d": 1,
-   "open_calls": 33,
+   "open_calls": 34,
    "top_funders": [
     "UNDP"
    ],
@@ -3124,13 +3170,13 @@
   },
   {
    "lane": "Agri-food jobs",
-   "signals_30d": 4,
+   "signals_30d": 6,
    "signals_prev30d": 6,
    "open_calls": 51,
    "top_funders": [
+    "African Development Bank",
     "IFC",
-    "Mastercard Foundation",
-    "African Development Bank"
+    "AfDB"
    ],
    "pitch": false,
    "asset": "the Vijana na Kilimo track record and Bridge's agribusiness clients"
@@ -3163,7 +3209,7 @@
    "lane": "Workforce & HR capacity",
    "signals_30d": 0,
    "signals_prev30d": 0,
-   "open_calls": 6,
+   "open_calls": 7,
    "top_funders": [],
    "pitch": false,
    "asset": "HR consulting, payroll and training for NGOs and SMEs"

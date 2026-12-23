@@ -1,34 +1,17 @@
 {
- "updated": "2026-12-22T12:20Z",
+ "updated": "2026-12-23T11:56Z",
  "log": [
   "Google Alert 1: 0 read, 0 new active",
-  "Google Alert 2: 0 read, 0 new active",
+  "Google Alert 2: 10 read, 2 new active",
   "Google Alert 3: 1 read, 1 new active",
-  "Google Alert 4: 0 read, 0 new active",
+  "Google Alert 4: 2 read, 0 new active",
   "Google Alert 5: 0 read, 0 new active",
-  "Google Alert 6: 1 read, 1 new active",
+  "Google Alert 6: 0 read, 0 new active",
   "fundsforNGOs: 64 read, 0 new active",
   "Mastercard Foundation: 39 read, 0 new active",
-  "World Bank procurement (Kenya): 100 read, 0 new active",
-  "Sheet: {\"added\":1}"
+  "World Bank procurement (Kenya): 100 read, 0 new active"
  ],
  "items": [
-  {
-   "id": "1ecfc9a09e34",
-   "v": 2,
-   "first_seen": "2026-11-11",
-   "title": "Enhancement of the Smart Academy Portal as Kenya\u2019s National Digital Skills Marketplace and Ecosystem Aggregator",
-   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00480438",
-   "source": "World Bank procurement (Kenya)",
-   "score": 8,
-   "deadline": "2026-12-22",
-   "contacts": [],
-   "kind": "RFP",
-   "lanes": [
-    "AI & digital skills"
-   ],
-   "funders": []
-  },
   {
    "id": "3a8d45cacc47",
    "v": 2,
@@ -197,6 +180,29 @@
    "kind": "Grant",
    "lanes": [],
    "funders": []
+  },
+  {
+   "id": "d646775da5bd",
+   "v": 2,
+   "first_seen": "2026-12-23",
+   "title": "EEAS Call for Expression of Interest for the recruitment of one Temporary Agent under ...",
+   "link": "https://www.eeas.europa.eu/eeas/eeas-call-expression-interest-recruitment-one-temporary-agent-under-article-2b-conditions-employment-24_en",
+   "source": "Google Alert 3",
+   "score": 5,
+   "deadline": "2027-01-25",
+   "contacts": [
+    "local-agents@eeas.europa.eu",
+    "ast-staff@eeas.europa.eu",
+    "eeas-hq-applications-ast@eeas.europa.eu"
+   ],
+   "kind": "RFP",
+   "lanes": [
+    "AI & digital skills",
+    "Workforce & HR capacity"
+   ],
+   "funders": [
+    "European Union"
+   ]
   },
   {
    "id": "76b497eb8fcf",
@@ -2303,6 +2309,34 @@
    "funders": []
   },
   {
+   "id": "d20925fde6c2",
+   "v": 2,
+   "first_seen": "2026-12-23",
+   "title": "CFAs: Alice&#39;s WonderDance Foundation Grant for Liverpool City Region (United Kingdom)",
+   "link": "https://www2.fundsforngos.org/fellowships/cfas-alices-wonderdance-foundation-grant-for-liverpool-city-region-united-kingdom/",
+   "source": "Google Alert 2",
+   "score": 5,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
+   "id": "0f9196a2875f",
+   "v": 2,
+   "first_seen": "2026-12-23",
+   "title": "Apply Now: Cultural Property Agreement Implementation Grants (Egypt) - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/fellowships/apply-now-cultural-property-agreement-implementation-grants-egypt/",
+   "source": "Google Alert 2",
+   "score": 5,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
+  },
+  {
    "id": "a90fc3f81206",
    "v": 2,
    "first_seen": "2026-11-08",
@@ -3209,7 +3243,7 @@
    "lane": "Workforce & HR capacity",
    "signals_30d": 0,
    "signals_prev30d": 0,
-   "open_calls": 7,
+   "open_calls": 8,
    "top_funders": [],
    "pitch": false,
    "asset": "HR consulting, payroll and training for NGOs and SMEs"

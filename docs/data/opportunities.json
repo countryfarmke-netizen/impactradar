@@ -1,33 +1,17 @@
 {
- "updated": "2026-12-23T11:56Z",
+ "updated": "2026-12-24T12:01Z",
  "log": [
   "Google Alert 1: 0 read, 0 new active",
-  "Google Alert 2: 10 read, 2 new active",
-  "Google Alert 3: 1 read, 1 new active",
-  "Google Alert 4: 2 read, 0 new active",
+  "Google Alert 2: 4 read, 1 new active",
+  "Google Alert 3: 0 read, 0 new active",
+  "Google Alert 4: 4 read, 0 new active",
   "Google Alert 5: 0 read, 0 new active",
-  "Google Alert 6: 0 read, 0 new active",
+  "Google Alert 6: 1 read, 0 new active",
   "fundsforNGOs: 64 read, 0 new active",
   "Mastercard Foundation: 39 read, 0 new active",
   "World Bank procurement (Kenya): 100 read, 0 new active"
  ],
  "items": [
-  {
-   "id": "3a8d45cacc47",
-   "v": 2,
-   "first_seen": "2026-12-04",
-   "title": "Construction Works of Bedele Animal Laboratory Projects in Bedele Town, South West Oromia, under Bureau of Agriculture.",
-   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485221",
-   "source": "World Bank procurement (Kenya)",
-   "score": 6,
-   "deadline": "2026-12-23",
-   "contacts": [],
-   "kind": "RFP",
-   "lanes": [
-    "Agri-food jobs"
-   ],
-   "funders": []
-  },
   {
    "id": "bc47773c8d7d",
    "v": 2,
@@ -1389,22 +1373,6 @@
    "funders": []
   },
   {
-   "id": "372ccfae9931",
-   "v": 2,
-   "first_seen": "2026-11-08",
-   "title": "Hiring of INDIVIDUAL CONSULTANT WATER RESOURCE EXPERT to implement the modernization concept and intervention under the Sindh Water and Agriculture Transformation (SWAT).",
-   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00480027",
-   "source": "World Bank procurement (Kenya)",
-   "score": 6,
-   "deadline": "",
-   "contacts": [],
-   "kind": "RFP",
-   "lanes": [
-    "Agri-food jobs"
-   ],
-   "funders": []
-  },
-  {
    "id": "aeb3b2781b18",
    "v": 2,
    "first_seen": "2026-11-13",
@@ -2337,22 +2305,6 @@
    "funders": []
   },
   {
-   "id": "a90fc3f81206",
-   "v": 2,
-   "first_seen": "2026-11-08",
-   "title": "Advanced Tailoring Skills Training for Women Entrepreneurs in Kyankwanzi District",
-   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479921",
-   "source": "World Bank procurement (Kenya)",
-   "score": 4,
-   "deadline": "",
-   "contacts": [],
-   "kind": "RFP",
-   "lanes": [],
-   "funders": [
-    "ILO"
-   ]
-  },
-  {
    "id": "7a7631434452",
    "v": 2,
    "first_seen": "2026-11-13",
@@ -2635,6 +2587,20 @@
    "funders": [
     "ILO"
    ]
+  },
+  {
+   "id": "c88c131d530d",
+   "v": 2,
+   "first_seen": "2026-12-24",
+   "title": "Call for Proposals : Digital Spark 2.0 Strategic Growth Small Grants - fundsforNGOs",
+   "link": "https://www2.fundsforngos.org/cat/call-for-proposals-digital-spark-2-0-strategic-growth-small-grants/",
+   "source": "Google Alert 2",
+   "score": 4,
+   "deadline": "",
+   "contacts": [],
+   "kind": "Grant",
+   "lanes": [],
+   "funders": []
   }
  ],
  "signals": [
@@ -3173,8 +3139,8 @@
  "trends": [
   {
    "lane": "AI & digital skills",
-   "signals_30d": 2,
-   "signals_prev30d": 1,
+   "signals_30d": 1,
+   "signals_prev30d": 2,
    "open_calls": 34,
    "top_funders": [
     "UNDP"
@@ -3206,7 +3172,7 @@
    "lane": "Agri-food jobs",
    "signals_30d": 6,
    "signals_prev30d": 6,
-   "open_calls": 51,
+   "open_calls": 49,
    "top_funders": [
     "African Development Bank",
     "IFC",

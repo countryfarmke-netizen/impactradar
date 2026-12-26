@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T11:53Z",
+ "updated": "2026-12-26T11:22Z",
  "log": [
   "Google Alert 1: 0 read, 0 new active",
-  "Google Alert 2: 1 read, 1 new active",
+  "Google Alert 2: 0 read, 0 new active",
   "Google Alert 3: 0 read, 0 new active",
-  "Google Alert 4: 0 read, 0 new active",
+  "Google Alert 4: 1 read, 0 new active",
   "Google Alert 5: 0 read, 0 new active",
   "Google Alert 6: 0 read, 0 new active",
   "fundsforNGOs: 64 read, 0 new active",
@@ -3153,7 +3153,7 @@
   {
    "lane": "Agri-food jobs",
    "signals_30d": 6,
-   "signals_prev30d": 6,
+   "signals_prev30d": 5,
    "open_calls": 47,
    "top_funders": [
     "African Development Bank",
